@@ -1,0 +1,13 @@
+state,app,num_traces,cpu_ms_avg,cpu_ms_std,cpu_ms_p50,cpu_ms_p95,cpu_ms_max,sched_pct_avg,sched_pct_p95,wall_pct_avg,wall_pct_p95
+mem_insufficient,com.UCMobile,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_insufficient,com.google.android.GoogleCamera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_insufficient,com.google.android.apps.photos,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_insufficient,com.sohu.inputmethod.sogou,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_insufficient,com.tencent.android.qqdownloader,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_insufficient,com.termux,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.UCMobile,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.google.android.GoogleCamera,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.google.android.apps.photos,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.sohu.inputmethod.sogou,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.tencent.android.qqdownloader,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,com.termux,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

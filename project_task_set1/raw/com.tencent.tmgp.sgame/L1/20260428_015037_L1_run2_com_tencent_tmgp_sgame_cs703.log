@@ -1,0 +1,1942 @@
+[   78.650790] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2401 ns
+[   78.651546] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2360 ns
+[   78.653322] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3500 ns
+[   78.653927] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2848 ns
+[   78.654031] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2401 ns
+[   78.671597] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4394 ns
+[   78.671728] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3092 ns
+[   78.681720] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5087 ns
+[   78.681853] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3744 ns
+[   78.721211] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=82234 ns
+[   78.721379] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4313 ns
+[   78.875138] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=11149 ns
+[   78.875507] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5859 ns
+[   78.889232] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=7324 ns
+[   78.889397] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4272 ns
+[   78.898386] CS703 thread_name=grep order=1 allocation_latency=11352 ns
+[   78.899301] CS703 thread_name=grep order=1 allocation_latency=1140 ns
+[   78.899415] CS703 thread_name=grep order=1 allocation_latency=854 ns
+[   78.899816] CS703 thread_name=grep order=1 allocation_latency=1017 ns
+[   78.900118] CS703 thread_name=grep order=1 allocation_latency=813 ns
+[   78.900307] CS703 thread_name=grep order=1 allocation_latency=1098 ns
+[   78.900383] CS703 thread_name=grep order=1 allocation_latency=1098 ns
+[   78.900478] CS703 thread_name=grep order=1 allocation_latency=814 ns
+[   78.900576] CS703 thread_name=grep order=1 allocation_latency=610 ns
+[   78.900671] CS703 thread_name=grep order=1 allocation_latency=1099 ns
+[   78.900763] CS703 thread_name=grep order=1 allocation_latency=854 ns
+[   78.901608] CS703 thread_name=grep order=1 allocation_latency=977 ns
+[   78.901743] CS703 thread_name=grep order=1 allocation_latency=895 ns
+[   78.901930] CS703 thread_name=grep order=1 allocation_latency=814 ns
+[   78.902269] CS703 thread_name=grep order=1 allocation_latency=977 ns
+[   78.902542] CS703 thread_name=grep order=1 allocation_latency=1099 ns
+[   78.903296] CS703 thread_name=grep order=1 allocation_latency=691 ns
+[   78.905432] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4639 ns
+[   78.905537] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3662 ns
+[   78.974401] CS703 thread_name=iptables-restor order=3 allocation_latency=89763 ns
+[   78.976169] CS703 thread_name=ip6tables-resto order=3 allocation_latency=39388 ns
+[   79.768464] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=15787 ns
+[   79.769034] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4272 ns
+[   79.784762] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=6755 ns
+[   79.784982] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5168 ns
+[   79.825904] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4558 ns
+[   79.826021] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2685 ns
+[   79.863215] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5900 ns
+[   79.863357] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3622 ns
+[   79.874162] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4639 ns
+[   79.874258] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3255 ns
+[   79.909847] CS703 thread_name=cmd order=1 allocation_latency=30029 ns
+[   79.910045] CS703 thread_name=cmd order=1 allocation_latency=3702 ns
+[   79.912862] CS703 thread_name=cmd order=1 allocation_latency=3825 ns
+[   79.913087] CS703 thread_name=cmd order=1 allocation_latency=5534 ns
+[   79.913207] CS703 thread_name=cmd order=1 allocation_latency=3459 ns
+[   79.913746] CS703 thread_name=cmd order=1 allocation_latency=3011 ns
+[   79.914231] CS703 thread_name=cmd order=1 allocation_latency=2645 ns
+[   79.918540] CS703 thread_name=cmd order=1 allocation_latency=5574 ns
+[   79.920279] CS703 thread_name=cmd order=1 allocation_latency=2848 ns
+[   79.920924] CS703 thread_name=binder:4913_1 order=1 allocation_latency=1953 ns
+[   79.954390] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4557 ns
+[   79.954473] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   79.983410] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=6551 ns
+[   79.983520] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2849 ns
+[   79.984781] CS703 thread_name=adbd order=1 allocation_latency=51880 ns
+[   79.991796] CS703 thread_name=sh order=2 allocation_latency=6999 ns
+[   79.992002] CS703 thread_name=sh order=1 allocation_latency=4191 ns
+[   79.992761] CS703 thread_name=sh order=1 allocation_latency=5615 ns
+[   79.993210] CS703 thread_name=sh order=1 allocation_latency=3581 ns
+[   79.994694] CS703 thread_name=sh order=1 allocation_latency=3133 ns
+[   79.994985] CS703 thread_name=sh order=1 allocation_latency=1140 ns
+[   79.995682] CS703 thread_name=sh order=1 allocation_latency=3784 ns
+[   79.995845] CS703 thread_name=sh order=1 allocation_latency=2889 ns
+[   79.996653] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4760 ns
+[   79.996806] CS703 thread_name=sh order=1 allocation_latency=1343 ns
+[   79.996842] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2970 ns
+[   79.997418] CS703 thread_name=sh order=1 allocation_latency=2685 ns
+[   79.997564] CS703 thread_name=sh order=1 allocation_latency=1465 ns
+[   79.997911] CS703 thread_name=sh order=1 allocation_latency=814 ns
+[   79.998753] CS703 thread_name=sh order=1 allocation_latency=3255 ns
+[   79.999273] CS703 thread_name=sh order=1 allocation_latency=1791 ns
+[   80.000582] CS703 thread_name=wm order=1 allocation_latency=936 ns
+[   80.001283] CS703 thread_name=wm order=1 allocation_latency=4598 ns
+[   80.001436] CS703 thread_name=wm order=1 allocation_latency=4802 ns
+[   80.001851] CS703 thread_name=wm order=1 allocation_latency=3906 ns
+[   80.002662] CS703 thread_name=wm order=1 allocation_latency=2360 ns
+[   80.002893] CS703 thread_name=wm order=1 allocation_latency=1871 ns
+[   80.003156] CS703 thread_name=wm order=1 allocation_latency=611 ns
+[   80.003382] CS703 thread_name=wm order=1 allocation_latency=2564 ns
+[   80.003652] CS703 thread_name=wm order=1 allocation_latency=1139 ns
+[   80.003949] CS703 thread_name=wm order=1 allocation_latency=651 ns
+[   80.004048] CS703 thread_name=wm order=1 allocation_latency=488 ns
+[   80.004214] CS703 thread_name=wm order=1 allocation_latency=1749 ns
+[   80.004815] CS703 thread_name=wm order=1 allocation_latency=1506 ns
+[   80.005107] CS703 thread_name=wm order=1 allocation_latency=2523 ns
+[   80.006337] CS703 thread_name=cmd order=1 allocation_latency=1017 ns
+[   80.006891] CS703 thread_name=cmd order=1 allocation_latency=1099 ns
+[   80.007029] CS703 thread_name=cmd order=1 allocation_latency=447 ns
+[   80.007304] CS703 thread_name=cmd order=1 allocation_latency=1261 ns
+[   80.007967] CS703 thread_name=cmd order=1 allocation_latency=1098 ns
+[   80.008061] CS703 thread_name=cmd order=1 allocation_latency=935 ns
+[   80.008449] CS703 thread_name=cmd order=1 allocation_latency=1018 ns
+[   80.008638] CS703 thread_name=cmd order=1 allocation_latency=773 ns
+[   80.008809] CS703 thread_name=cmd order=1 allocation_latency=773 ns
+[   80.008929] CS703 thread_name=cmd order=2 allocation_latency=1750 ns
+[   80.009014] CS703 thread_name=cmd order=1 allocation_latency=488 ns
+[   80.009140] CS703 thread_name=cmd order=1 allocation_latency=692 ns
+[   80.009201] CS703 thread_name=cmd order=1 allocation_latency=1058 ns
+[   80.009275] CS703 thread_name=cmd order=1 allocation_latency=407 ns
+[   80.009362] CS703 thread_name=cmd order=1 allocation_latency=4801 ns
+[   80.009428] CS703 thread_name=cmd order=1 allocation_latency=732 ns
+[   80.009503] CS703 thread_name=cmd order=1 allocation_latency=406 ns
+[   80.009571] CS703 thread_name=cmd order=1 allocation_latency=448 ns
+[   80.009660] CS703 thread_name=cmd order=1 allocation_latency=732 ns
+[   80.010762] CS703 thread_name=cmd order=1 allocation_latency=732 ns
+[   80.010843] CS703 thread_name=cmd order=1 allocation_latency=1220 ns
+[   80.010886] CS703 thread_name=cmd order=1 allocation_latency=733 ns
+[   80.010946] CS703 thread_name=cmd order=1 allocation_latency=489 ns
+[   80.011127] CS703 thread_name=cmd order=1 allocation_latency=529 ns
+[   80.011253] CS703 thread_name=cmd order=1 allocation_latency=733 ns
+[   80.011437] CS703 thread_name=cmd order=1 allocation_latency=896 ns
+[   80.012057] CS703 thread_name=cmd order=1 allocation_latency=651 ns
+[   80.012709] CS703 thread_name=binder:4918_1 order=1 allocation_latency=1302 ns
+[   80.017393] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3744 ns
+[   80.017455] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2279 ns
+[   80.042286] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=32796 ns
+[   80.042607] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   80.048505] CS703 thread_name=sh order=1 allocation_latency=1993 ns
+[   80.049416] CS703 thread_name=sh order=1 allocation_latency=2116 ns
+[   80.049874] CS703 thread_name=sh order=1 allocation_latency=1994 ns
+[   80.050926] CS703 thread_name=sh order=1 allocation_latency=29988 ns
+[   80.051019] CS703 thread_name=sh order=1 allocation_latency=2808 ns
+[   80.051500] CS703 thread_name=sh order=1 allocation_latency=17863 ns
+[   80.051874] CS703 thread_name=sh order=1 allocation_latency=2278 ns
+[   80.052113] CS703 thread_name=sh order=1 allocation_latency=10783 ns
+[   80.052173] CS703 thread_name=sh order=1 allocation_latency=3540 ns
+[   80.052560] CS703 thread_name=sh order=1 allocation_latency=4069 ns
+[   80.052664] CS703 thread_name=sh order=1 allocation_latency=2563 ns
+[   80.052817] CS703 thread_name=sh order=1 allocation_latency=1668 ns
+[   80.053089] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=25391 ns
+[   80.053234] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3459 ns
+[   80.053505] CS703 thread_name=sh order=1 allocation_latency=1912 ns
+[   80.053869] CS703 thread_name=sh order=1 allocation_latency=1058 ns
+[   80.055107] CS703 thread_name=input order=1 allocation_latency=4476 ns
+[   80.055643] CS703 thread_name=input order=1 allocation_latency=5493 ns
+[   80.055766] CS703 thread_name=input order=1 allocation_latency=3988 ns
+[   80.056064] CS703 thread_name=input order=1 allocation_latency=5697 ns
+[   80.056324] CS703 thread_name=input order=1 allocation_latency=2645 ns
+[   80.056770] CS703 thread_name=input order=1 allocation_latency=5941 ns
+[   80.056963] CS703 thread_name=input order=1 allocation_latency=9074 ns
+[   80.057043] CS703 thread_name=input order=1 allocation_latency=5981 ns
+[   80.057171] CS703 thread_name=input order=1 allocation_latency=3785 ns
+[   80.057417] CS703 thread_name=input order=1 allocation_latency=5453 ns
+[   80.057778] CS703 thread_name=input order=1 allocation_latency=2075 ns
+[   80.057952] CS703 thread_name=input order=1 allocation_latency=5127 ns
+[   80.058044] CS703 thread_name=input order=1 allocation_latency=5086 ns
+[   80.058487] CS703 thread_name=input order=1 allocation_latency=4924 ns
+[   80.058746] CS703 thread_name=input order=1 allocation_latency=1017 ns
+[   80.059057] CS703 thread_name=input order=1 allocation_latency=4598 ns
+[   80.061038] CS703 thread_name=cmd order=1 allocation_latency=2075 ns
+[   80.061771] CS703 thread_name=cmd order=1 allocation_latency=1465 ns
+[   80.061872] CS703 thread_name=cmd order=2 allocation_latency=16927 ns
+[   80.062431] CS703 thread_name=cmd order=1 allocation_latency=1506 ns
+[   80.062743] CS703 thread_name=cmd order=1 allocation_latency=732 ns
+[   80.063676] CS703 thread_name=cmd order=1 allocation_latency=7162 ns
+[   80.064098] CS703 thread_name=cmd order=1 allocation_latency=2034 ns
+[   80.064434] CS703 thread_name=cmd order=1 allocation_latency=977 ns
+[   80.064753] CS703 thread_name=cmd order=1 allocation_latency=1425 ns
+[   80.064948] CS703 thread_name=cmd order=1 allocation_latency=528 ns
+[   80.065159] CS703 thread_name=cmd order=1 allocation_latency=692 ns
+[   80.065339] CS703 thread_name=cmd order=1 allocation_latency=854 ns
+[   80.065428] CS703 thread_name=cmd order=1 allocation_latency=1180 ns
+[   80.065507] CS703 thread_name=cmd order=1 allocation_latency=488 ns
+[   80.065600] CS703 thread_name=cmd order=1 allocation_latency=1140 ns
+[   80.065718] CS703 thread_name=cmd order=1 allocation_latency=570 ns
+[   80.065803] CS703 thread_name=cmd order=1 allocation_latency=854 ns
+[   80.065912] CS703 thread_name=cmd order=1 allocation_latency=488 ns
+[   80.065996] CS703 thread_name=cmd order=1 allocation_latency=773 ns
+[   80.067473] CS703 thread_name=cmd order=1 allocation_latency=1221 ns
+[   80.067541] CS703 thread_name=cmd order=1 allocation_latency=691 ns
+[   80.067620] CS703 thread_name=cmd order=1 allocation_latency=488 ns
+[   80.067705] CS703 thread_name=cmd order=1 allocation_latency=733 ns
+[   80.067806] CS703 thread_name=cmd order=1 allocation_latency=854 ns
+[   80.068141] CS703 thread_name=cmd order=1 allocation_latency=1547 ns
+[   80.068465] CS703 thread_name=cmd order=1 allocation_latency=1099 ns
+[   80.069141] CS703 thread_name=cmd order=1 allocation_latency=5697 ns
+[   80.069593] CS703 thread_name=binder:4923_1 order=1 allocation_latency=2441 ns
+[   80.111127] CS703 thread_name=RenderThread order=1 allocation_latency=12858 ns
+[   80.260715] CS703 thread_name=RenderThread order=1 allocation_latency=68807 ns
+[   80.288302] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=7447 ns
+[   80.288554] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1058 ns
+[   80.408890] CS703 thread_name=RenderThread order=1 allocation_latency=7040 ns
+[   80.409147] CS703 thread_name=binder:447_5 order=1 allocation_latency=9684 ns
+[   80.458859] CS703 thread_name=RenderThread order=1 allocation_latency=33244 ns
+[   80.641822] CS703 thread_name=binder:447_4 order=1 allocation_latency=11149 ns
+[   80.675540] CS703 thread_name=FileWatcherThre order=1 allocation_latency=40772 ns
+[   80.695210] CS703 thread_name=DefaultDispatch order=2 allocation_latency=122884 ns
+[   80.709835] CS703 thread_name=android.hardwar order=1 allocation_latency=2157 ns
+[   80.716480] CS703 thread_name=android.hardwar order=1 allocation_latency=2075 ns
+[   80.724936] CS703 thread_name=NodeLooperThrea order=1 allocation_latency=25269 ns
+[   80.726294] CS703 thread_name=android.hardwar order=1 allocation_latency=2808 ns
+[   80.731413] CS703 thread_name=android.hardwar order=1 allocation_latency=2929 ns
+[   80.741733] CS703 thread_name=binder:447_5 order=1 allocation_latency=2523 ns
+[   80.947509] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=7650 ns
+[   80.948355] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5697 ns
+[   80.959517] CS703 thread_name=sh order=2 allocation_latency=4760 ns
+[   80.960462] CS703 thread_name=sh order=1 allocation_latency=4232 ns
+[   80.960907] CS703 thread_name=sh order=1 allocation_latency=2889 ns
+[   80.962061] CS703 thread_name=sh order=1 allocation_latency=3173 ns
+[   80.962478] CS703 thread_name=sh order=1 allocation_latency=1669 ns
+[   80.962491] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=6144 ns
+[   80.962734] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4314 ns
+[   80.962888] CS703 thread_name=sh order=1 allocation_latency=2970 ns
+[   80.964071] CS703 thread_name=sh order=1 allocation_latency=3255 ns
+[   80.964270] CS703 thread_name=sh order=1 allocation_latency=1749 ns
+[   80.965043] CS703 thread_name=sh order=1 allocation_latency=1465 ns
+[   80.965827] CS703 thread_name=sh order=1 allocation_latency=2970 ns
+[   80.966242] CS703 thread_name=sh order=1 allocation_latency=2970 ns
+[   80.966494] CS703 thread_name=sh order=1 allocation_latency=3540 ns
+[   80.967523] CS703 thread_name=sh order=1 allocation_latency=3662 ns
+[   80.968186] CS703 thread_name=sh order=1 allocation_latency=2563 ns
+[   80.969115] CS703 thread_name=sh order=1 allocation_latency=3987 ns
+[   80.970134] CS703 thread_name=grep order=1 allocation_latency=3051 ns
+[   80.970525] CS703 thread_name=grep order=1 allocation_latency=3906 ns
+[   80.971085] CS703 thread_name=grep order=1 allocation_latency=2930 ns
+[   80.971510] CS703 thread_name=grep order=1 allocation_latency=3011 ns
+[   80.972174] CS703 thread_name=grep order=1 allocation_latency=2238 ns
+[   80.972444] CS703 thread_name=grep order=1 allocation_latency=2848 ns
+[   80.972555] CS703 thread_name=grep order=1 allocation_latency=1994 ns
+[   80.973141] CS703 thread_name=grep order=1 allocation_latency=1953 ns
+[   80.973534] CS703 thread_name=grep order=1 allocation_latency=3622 ns
+[   80.973853] CS703 thread_name=grep order=1 allocation_latency=1221 ns
+[   80.973953] CS703 thread_name=grep order=1 allocation_latency=692 ns
+[   80.974057] CS703 thread_name=grep order=1 allocation_latency=1180 ns
+[   80.974166] CS703 thread_name=grep order=1 allocation_latency=570 ns
+[   80.974249] CS703 thread_name=grep order=1 allocation_latency=1139 ns
+[   80.974377] CS703 thread_name=grep order=1 allocation_latency=1383 ns
+[   80.978773] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=28198 ns
+[   80.978840] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2686 ns
+[   80.979042] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2563 ns
+[   81.098192] CS703 thread_name=wpa_supplicant order=3 allocation_latency=13102 ns
+[   81.341887] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=48340 ns
+[   81.342168] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4801 ns
+[   81.356131] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5697 ns
+[   81.356348] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3296 ns
+[   81.381605] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5127 ns
+[   81.403054] CS703 thread_name=binder:1338_2 order=1 allocation_latency=18270 ns
+[   81.405875] CS703 thread_name=binder:1338_2 order=1 allocation_latency=10132 ns
+[   81.422250] CS703 thread_name=main order=1 allocation_latency=814 ns
+[   81.422308] CS703 thread_name=main order=1 allocation_latency=610 ns
+[   81.422354] CS703 thread_name=main order=1 allocation_latency=569 ns
+[   81.422390] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.422423] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.422454] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.422487] CS703 thread_name=main order=1 allocation_latency=489 ns
+[   81.422767] CS703 thread_name=main order=1 allocation_latency=732 ns
+[   81.423720] CS703 thread_name=main order=2 allocation_latency=9603 ns
+[   81.424126] CS703 thread_name=binder:1338_1 order=1 allocation_latency=8342 ns
+[   81.427129] CS703 thread_name=binder:444_1 order=8 allocation_latency=27913 ns
+[   81.428533] CS703 thread_name=binder:444_1 order=8 allocation_latency=25309 ns
+[   81.429075] CS703 thread_name=binder:444_1 order=8 allocation_latency=33570 ns
+[   81.429092] CS703 thread_name=binder:444_1 order=4 allocation_latency=3336 ns
+[   81.429131] CS703 thread_name=binder:444_1 order=4 allocation_latency=32918 ns
+[   81.429141] CS703 thread_name=binder:444_1 order=4 allocation_latency=3174 ns
+[   81.429146] CS703 thread_name=binder:444_1 order=4 allocation_latency=2279 ns
+[   81.429622] CS703 thread_name=binder:444_1 order=8 allocation_latency=23438 ns
+[   81.429631] CS703 thread_name=binder:444_1 order=4 allocation_latency=2604 ns
+[   81.429635] CS703 thread_name=binder:444_1 order=4 allocation_latency=2116 ns
+[   81.429639] CS703 thread_name=binder:444_1 order=4 allocation_latency=2035 ns
+[   81.429676] CS703 thread_name=binder:444_1 order=4 allocation_latency=2605 ns
+[   81.429682] CS703 thread_name=binder:444_1 order=4 allocation_latency=2686 ns
+[   81.429687] CS703 thread_name=binder:444_1 order=4 allocation_latency=2971 ns
+[   81.429692] CS703 thread_name=binder:444_1 order=4 allocation_latency=2360 ns
+[   81.429697] CS703 thread_name=binder:444_1 order=4 allocation_latency=2808 ns
+[   81.430145] CS703 thread_name=binder:444_1 order=8 allocation_latency=24984 ns
+[   81.430153] CS703 thread_name=binder:444_1 order=4 allocation_latency=2848 ns
+[   81.430157] CS703 thread_name=binder:444_1 order=4 allocation_latency=2604 ns
+[   81.430162] CS703 thread_name=binder:444_1 order=4 allocation_latency=2523 ns
+[   81.430167] CS703 thread_name=binder:444_1 order=4 allocation_latency=2726 ns
+[   81.430172] CS703 thread_name=binder:444_1 order=4 allocation_latency=2563 ns
+[   81.430175] CS703 thread_name=binder:444_1 order=4 allocation_latency=2075 ns
+[   81.430180] CS703 thread_name=binder:444_1 order=4 allocation_latency=2197 ns
+[   81.430183] CS703 thread_name=binder:444_1 order=4 allocation_latency=1913 ns
+[   81.430589] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=4680 ns
+[   81.448235] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=895 ns
+[   81.449709] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=732 ns
+[   81.450822] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1058 ns
+[   81.451209] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=733 ns
+[   81.459212] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=936 ns
+[   81.463730] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1140 ns
+[   81.474146] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1221 ns
+[   81.478136] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.479443] CS703 thread_name=cent.tmgp.sgame order=3 allocation_latency=1831 ns
+[   81.500091] CS703 thread_name=Thread-4 order=1 allocation_latency=773 ns
+[   81.503462] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1465 ns
+[   81.509076] CS703 thread_name=Thread-5 order=1 allocation_latency=1384 ns
+[   81.509087] CS703 thread_name=Thread-5 order=2 allocation_latency=936 ns
+[   81.509115] CS703 thread_name=Thread-5 order=2 allocation_latency=896 ns
+[   81.519916] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=773 ns
+[   81.530597] CS703 thread_name=Thread-5 order=2 allocation_latency=1302 ns
+[   81.531353] CS703 thread_name=Thread-5 order=3 allocation_latency=11922 ns
+[   81.533549] CS703 thread_name=Thread-5 order=2 allocation_latency=976 ns
+[   81.534303] CS703 thread_name=Thread-5 order=1 allocation_latency=448 ns
+[   81.534712] CS703 thread_name=Thread-5 order=3 allocation_latency=1505 ns
+[   81.539538] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=691 ns
+[   81.540180] CS703 thread_name=Thread-5 order=2 allocation_latency=1506 ns
+[   81.540846] CS703 thread_name=Thread-5 order=1 allocation_latency=1099 ns
+[   81.545789] CS703 thread_name=cent.tmgp.sgame order=3 allocation_latency=1343 ns
+[   81.547366] CS703 thread_name=Thread-5 order=3 allocation_latency=2442 ns
+[   81.547637] CS703 thread_name=Thread-5 order=2 allocation_latency=1221 ns
+[   81.549707] CS703 thread_name=Thread-5 order=2 allocation_latency=1180 ns
+[   81.551921] CS703 thread_name=Thread-5 order=3 allocation_latency=1384 ns
+[   81.554104] CS703 thread_name=Thread-5 order=1 allocation_latency=529 ns
+[   81.555870] CS703 thread_name=Thread-5 order=2 allocation_latency=1221 ns
+[   81.557409] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=733 ns
+[   81.560528] CS703 thread_name=Thread-5 order=2 allocation_latency=8260 ns
+[   81.562735] CS703 thread_name=Thread-5 order=2 allocation_latency=1180 ns
+[   81.562988] CS703 thread_name=Thread-5 order=1 allocation_latency=651 ns
+[   81.564037] CS703 thread_name=main order=1 allocation_latency=6551 ns
+[   81.564096] CS703 thread_name=main order=1 allocation_latency=611 ns
+[   81.564142] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.564179] CS703 thread_name=main order=1 allocation_latency=611 ns
+[   81.564211] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.564239] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.564269] CS703 thread_name=main order=1 allocation_latency=529 ns
+[   81.564804] CS703 thread_name=main order=1 allocation_latency=6063 ns
+[   81.565751] CS703 thread_name=Thread-5 order=2 allocation_latency=1506 ns
+[   81.573946] CS703 thread_name=AsyncTask #1 order=3 allocation_latency=11760 ns
+[   81.576481] CS703 thread_name=RenderThread order=2 allocation_latency=936 ns
+[   81.578634] CS703 thread_name=Thread-5 order=2 allocation_latency=1424 ns
+[   81.581355] CS703 thread_name=cent.tmgp.sgame order=3 allocation_latency=1302 ns
+[   81.581416] CS703 thread_name=SharedPreferenc order=1 allocation_latency=1383 ns
+[   81.582042] CS703 thread_name=RenderThread order=2 allocation_latency=1343 ns
+[   81.583331] CS703 thread_name=Thread-5 order=2 allocation_latency=814 ns
+[   81.587877] CS703 thread_name=Thread-5 order=2 allocation_latency=18921 ns
+[   81.588166] CS703 thread_name=RenderThread order=1 allocation_latency=1098 ns
+[   81.588361] CS703 thread_name=RenderThread order=1 allocation_latency=448 ns
+[   81.588643] CS703 thread_name=RenderThread order=2 allocation_latency=1017 ns
+[   81.588648] CS703 thread_name=RenderThread order=1 allocation_latency=406 ns
+[   81.589354] CS703 thread_name=RenderThread order=1 allocation_latency=569 ns
+[   81.589547] CS703 thread_name=RenderThread order=1 allocation_latency=569 ns
+[   81.589560] CS703 thread_name=RenderThread order=2 allocation_latency=773 ns
+[   81.594423] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=773 ns
+[   81.594722] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=7975 ns
+[   81.603425] CS703 thread_name=:xg_vip_service order=1 allocation_latency=7202 ns
+[   81.603803] CS703 thread_name=CrashSightThrea order=1 allocation_latency=5859 ns
+[   81.604602] CS703 thread_name=CrashSightThrea order=2 allocation_latency=1424 ns
+[   81.609739] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1221 ns
+[   81.609807] CS703 thread_name=:xg_vip_service order=1 allocation_latency=1180 ns
+[   81.610348] CS703 thread_name=:xg_vip_service order=1 allocation_latency=5981 ns
+[   81.610410] CS703 thread_name=CrashSightThrea order=1 allocation_latency=4680 ns
+[   81.610418] CS703 thread_name=:xg_vip_service order=1 allocation_latency=813 ns
+[   81.610879] CS703 thread_name=:xg_vip_service order=1 allocation_latency=692 ns
+[   81.610995] CS703 thread_name=:xg_vip_service order=1 allocation_latency=3662 ns
+[   81.615230] CS703 thread_name=binder:4958_2 order=1 allocation_latency=895 ns
+[   81.616443] CS703 thread_name=:xg_vip_service order=1 allocation_latency=977 ns
+[   81.618878] CS703 thread_name=:xg_vip_service order=1 allocation_latency=1668 ns
+[   81.622373] CS703 thread_name=binder:1338_1 order=1 allocation_latency=1668 ns
+[   81.622424] CS703 thread_name=SharedPreferenc order=1 allocation_latency=17945 ns
+[   81.626787] CS703 thread_name=:xg_vip_service order=3 allocation_latency=7568 ns
+[   81.628566] CS703 thread_name=tpnsQ-3 order=1 allocation_latency=4313 ns
+[   81.629063] CS703 thread_name=CS_ASYNC_UPLOAD order=1 allocation_latency=1221 ns
+[   81.629087] CS703 thread_name=CS_ASYNC_UPLOAD order=3 allocation_latency=1506 ns
+[   81.629158] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=10742 ns
+[   81.630299] CS703 thread_name=.baseapi.thread order=1 allocation_latency=1465 ns
+[   81.630376] CS703 thread_name=.baseapi.thread order=3 allocation_latency=14567 ns
+[   81.630666] CS703 thread_name=TMQTT_INIT order=1 allocation_latency=1831 ns
+[   81.632665] CS703 thread_name=.baseapi.thread order=1 allocation_latency=10864 ns
+[   81.632787] CS703 thread_name=android.hardwar order=1 allocation_latency=1343 ns
+[   81.632978] CS703 thread_name=tpnsQ-7 order=1 allocation_latency=4842 ns
+[   81.635258] CS703 thread_name=tpnsQ-11 order=1 allocation_latency=4923 ns
+[   81.636291] CS703 thread_name=tpnsQ-13 order=1 allocation_latency=1343 ns
+[   81.636615] CS703 thread_name=TMQTT_INIT order=3 allocation_latency=6632 ns
+[   81.637180] CS703 thread_name=.baseapi.thread order=3 allocation_latency=1790 ns
+[   81.639000] CS703 thread_name=TMQTT_INIT order=1 allocation_latency=11759 ns
+[   81.641088] CS703 thread_name=queued-work-loo order=1 allocation_latency=1831 ns
+[   81.641211] CS703 thread_name=.baseapi.thread order=1 allocation_latency=5208 ns
+[   81.641332] CS703 thread_name=surfaceflinger order=1 allocation_latency=11231 ns
+[   81.641542] CS703 thread_name=tpnsQ-21 order=1 allocation_latency=3540 ns
+[   81.642175] CS703 thread_name=TMQTT_INIT order=3 allocation_latency=1587 ns
+[   81.642357] CS703 thread_name=tpnsQ-22 order=1 allocation_latency=1709 ns
+[   81.643702] CS703 thread_name=tpnsQ-24 order=1 allocation_latency=1383 ns
+[   81.644298] CS703 thread_name=tpnsQ-25 order=1 allocation_latency=1749 ns
+[   81.645645] CS703 thread_name=TMQTT_INIT order=3 allocation_latency=7324 ns
+[   81.645932] CS703 thread_name=logd.klogd order=1 allocation_latency=1871 ns
+[   81.647477] CS703 thread_name=TMQTT_INIT order=3 allocation_latency=1790 ns
+[   81.648531] CS703 thread_name=TMQTT_INIT order=1 allocation_latency=1547 ns
+[   81.651143] CS703 thread_name=TMQTT_INIT order=1 allocation_latency=1261 ns
+[   81.652017] CS703 thread_name=TMQTT_INIT order=3 allocation_latency=1668 ns
+[   81.654952] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=732 ns
+[   81.657070] CS703 thread_name=tpnsQ-38 order=1 allocation_latency=1099 ns
+[   81.660811] CS703 thread_name=netd order=1 allocation_latency=1505 ns
+[   81.661417] CS703 thread_name=Dns_100_10134 order=3 allocation_latency=17822 ns
+[   81.662183] CS703 thread_name=logd.klogd order=1 allocation_latency=17049 ns
+[   81.662470] CS703 thread_name=CS_ASYNC_UPLOAD order=2 allocation_latency=10132 ns
+[   81.663143] CS703 thread_name=.baseapi.thread order=3 allocation_latency=1424 ns
+[   81.663267] CS703 thread_name=.baseapi.thread order=1 allocation_latency=1465 ns
+[   81.663656] CS703 thread_name=CS_ASYNC_UPLOAD order=3 allocation_latency=1872 ns
+[   81.663825] CS703 thread_name=tpnsQ-40 order=1 allocation_latency=1424 ns
+[   81.664671] CS703 thread_name=.baseapi.thread order=1 allocation_latency=1709 ns
+[   81.665260] CS703 thread_name=tpnsQ-41 order=1 allocation_latency=1058 ns
+[   81.665966] CS703 thread_name=android.hardwar order=1 allocation_latency=1099 ns
+[   81.666300] CS703 thread_name=tpnsQ-42 order=1 allocation_latency=8829 ns
+[   81.667572] CS703 thread_name=.baseapi.thread order=1 allocation_latency=1750 ns
+[   81.667797] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1302 ns
+[   81.668584] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=773 ns
+[   81.686921] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.690373] CS703 thread_name=binder:447_5 order=1 allocation_latency=8383 ns
+[   81.697265] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.702880] CS703 thread_name=MQTT Con: 080ff order=1 allocation_latency=5819 ns
+[   81.706311] CS703 thread_name=MQTT Con: 080ff order=3 allocation_latency=1954 ns
+[   81.711781] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1220 ns
+[   81.711862] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.726795] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1139 ns
+[   81.733401] CS703 thread_name=CS_ASYNC_UPLOAD order=1 allocation_latency=1058 ns
+[   81.736120] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=855 ns
+[   81.736205] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.736271] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=691 ns
+[   81.736339] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.736406] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.737626] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1099 ns
+[   81.737701] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=691 ns
+[   81.737855] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=773 ns
+[   81.738814] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.738864] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.738909] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=528 ns
+[   81.739237] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=8626 ns
+[   81.739311] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=407 ns
+[   81.740569] CS703 thread_name=binder:447_5 order=2 allocation_latency=6592 ns
+[   81.740768] CS703 thread_name=surfaceflinger order=1 allocation_latency=691 ns
+[   81.740854] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=2116 ns
+[   81.743114] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1099 ns
+[   81.743197] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=569 ns
+[   81.743275] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.743343] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.746135] CS703 thread_name=MQTT Con: 080ff order=1 allocation_latency=679607 ns
+[   81.747029] CS703 thread_name=input_engine_wo order=1 allocation_latency=6673 ns
+[   81.749796] CS703 thread_name=input_engine_wo order=1 allocation_latency=1628 ns
+[   81.752265] CS703 thread_name=input_engine_wo order=1 allocation_latency=1709 ns
+[   81.752759] CS703 thread_name=input_engine_wo order=1 allocation_latency=691 ns
+[   81.752860] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.752920] CS703 thread_name=input_engine_wo order=1 allocation_latency=732 ns
+[   81.752984] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.753050] CS703 thread_name=input_engine_wo order=1 allocation_latency=652 ns
+[   81.753110] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.753177] CS703 thread_name=input_engine_wo order=1 allocation_latency=406 ns
+[   81.753243] CS703 thread_name=input_engine_wo order=1 allocation_latency=651 ns
+[   81.753723] CS703 thread_name=input_engine_wo order=1 allocation_latency=1506 ns
+[   81.753788] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.753840] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.753892] CS703 thread_name=input_engine_wo order=1 allocation_latency=773 ns
+[   81.754681] CS703 thread_name=input_engine_wo order=1 allocation_latency=1424 ns
+[   81.754771] CS703 thread_name=input_engine_wo order=1 allocation_latency=610 ns
+[   81.754837] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.754912] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.754981] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.755590] CS703 thread_name=input_engine_wo order=1 allocation_latency=976 ns
+[   81.756212] CS703 thread_name=input_engine_wo order=1 allocation_latency=814 ns
+[   81.756290] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.756509] CS703 thread_name=input_engine_wo order=1 allocation_latency=895 ns
+[   81.756938] CS703 thread_name=input_engine_wo order=1 allocation_latency=895 ns
+[   81.757012] CS703 thread_name=input_engine_wo order=1 allocation_latency=691 ns
+[   81.757145] CS703 thread_name=input_engine_wo order=1 allocation_latency=895 ns
+[   81.757220] CS703 thread_name=input_engine_wo order=1 allocation_latency=569 ns
+[   81.757838] CS703 thread_name=input_engine_wo order=1 allocation_latency=854 ns
+[   81.758063] CS703 thread_name=input_engine_wo order=1 allocation_latency=155599 ns
+[   81.758148] CS703 thread_name=input_engine_wo order=1 allocation_latency=1180 ns
+[   81.758218] CS703 thread_name=input_engine_wo order=1 allocation_latency=896 ns
+[   81.758265] CS703 thread_name=input_engine_wo order=1 allocation_latency=569 ns
+[   81.758332] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.758459] CS703 thread_name=input_engine_wo order=1 allocation_latency=5737 ns
+[   81.758504] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.758832] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.759021] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.759128] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.759194] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.759256] CS703 thread_name=input_engine_wo order=1 allocation_latency=732 ns
+[   81.759306] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.759365] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.759438] CS703 thread_name=input_engine_wo order=1 allocation_latency=732 ns
+[   81.759487] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.759548] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.760158] CS703 thread_name=input_engine_wo order=1 allocation_latency=691 ns
+[   81.760236] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.760311] CS703 thread_name=input_engine_wo order=1 allocation_latency=611 ns
+[   81.760375] CS703 thread_name=input_engine_wo order=1 allocation_latency=569 ns
+[   81.760443] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.760522] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.760875] CS703 thread_name=input_engine_wo order=1 allocation_latency=895 ns
+[   81.760956] CS703 thread_name=tpnsT-0 order=1 allocation_latency=610 ns
+[   81.761022] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.761157] CS703 thread_name=input_engine_wo order=1 allocation_latency=936 ns
+[   81.761212] CS703 thread_name=input_engine_wo order=1 allocation_latency=1302 ns
+[   81.761452] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.761556] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.761634] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.761751] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.762048] CS703 thread_name=input_engine_wo order=1 allocation_latency=611 ns
+[   81.762098] CS703 thread_name=RenderThread order=1 allocation_latency=1791 ns
+[   81.762169] CS703 thread_name=input_engine_wo order=1 allocation_latency=732 ns
+[   81.762204] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1669 ns
+[   81.762239] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.762381] CS703 thread_name=input_engine_wo order=1 allocation_latency=691 ns
+[   81.762455] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.762798] CS703 thread_name=binder:444_1 order=8 allocation_latency=27629 ns
+[   81.762836] CS703 thread_name=input_engine_wo order=1 allocation_latency=855 ns
+[   81.762909] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.762952] CS703 thread_name=input_engine_wo order=2 allocation_latency=1180 ns
+[   81.763116] CS703 thread_name=input_engine_wo order=1 allocation_latency=4923 ns
+[   81.763327] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.763432] CS703 thread_name=input_engine_wo order=1 allocation_latency=326 ns
+[   81.763507] CS703 thread_name=input_engine_wo order=1 allocation_latency=570 ns
+[   81.763583] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.763711] CS703 thread_name=input_engine_wo order=1 allocation_latency=610 ns
+[   81.763773] CS703 thread_name=input_engine_wo order=1 allocation_latency=570 ns
+[   81.763886] CS703 thread_name=input_engine_wo order=1 allocation_latency=651 ns
+[   81.763983] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.764044] CS703 thread_name=input_engine_wo order=1 allocation_latency=651 ns
+[   81.764113] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.764179] CS703 thread_name=input_engine_wo order=1 allocation_latency=691 ns
+[   81.764238] CS703 thread_name=input_engine_wo order=1 allocation_latency=326 ns
+[   81.764306] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.764384] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.764445] CS703 thread_name=input_engine_wo order=1 allocation_latency=610 ns
+[   81.764516] CS703 thread_name=input_engine_wo order=1 allocation_latency=570 ns
+[   81.764851] CS703 thread_name=input_engine_wo order=1 allocation_latency=611 ns
+[   81.764933] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765007] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765082] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765150] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.765229] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765305] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.765375] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.765463] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.765534] CS703 thread_name=input_engine_wo order=1 allocation_latency=406 ns
+[   81.765606] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.765717] CS703 thread_name=input_engine_wo order=1 allocation_latency=651 ns
+[   81.765798] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765872] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.765939] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.766009] CS703 thread_name=input_engine_wo order=1 allocation_latency=570 ns
+[   81.766084] CS703 thread_name=input_engine_wo order=1 allocation_latency=570 ns
+[   81.766207] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.766274] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.766346] CS703 thread_name=input_engine_wo order=1 allocation_latency=325 ns
+[   81.766479] CS703 thread_name=input_engine_wo order=1 allocation_latency=610 ns
+[   81.766547] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.766612] CS703 thread_name=input_engine_wo order=1 allocation_latency=407 ns
+[   81.766683] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.766754] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.766818] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.766898] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.766964] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.767750] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.767860] CS703 thread_name=input_engine_wo order=1 allocation_latency=569 ns
+[   81.767949] CS703 thread_name=input_engine_wo order=1 allocation_latency=610 ns
+[   81.768012] CS703 thread_name=input_engine_wo order=1 allocation_latency=406 ns
+[   81.768081] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.768149] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.768208] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.768439] CS703 thread_name=input_engine_wo order=1 allocation_latency=1261 ns
+[   81.768515] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.768575] CS703 thread_name=input_engine_wo order=1 allocation_latency=447 ns
+[   81.768640] CS703 thread_name=input_engine_wo order=1 allocation_latency=489 ns
+[   81.768706] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.768766] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.768837] CS703 thread_name=input_engine_wo order=1 allocation_latency=488 ns
+[   81.768914] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.768983] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.769060] CS703 thread_name=input_engine_wo order=1 allocation_latency=366 ns
+[   81.769128] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.769196] CS703 thread_name=input_engine_wo order=1 allocation_latency=3865 ns
+[   81.769677] CS703 thread_name=input_engine_wo order=1 allocation_latency=1750 ns
+[   81.770032] CS703 thread_name=input_engine_wo order=1 allocation_latency=936 ns
+[   81.770510] CS703 thread_name=ConnectivityThr order=1 allocation_latency=570 ns
+[   81.772834] CS703 thread_name=input_engine_wo order=1 allocation_latency=1180 ns
+[   81.773268] CS703 thread_name=RenderThread order=1 allocation_latency=1262 ns
+[   81.774094] CS703 thread_name=binder:444_1 order=4 allocation_latency=3337 ns
+[   81.774101] CS703 thread_name=binder:444_1 order=4 allocation_latency=1953 ns
+[   81.774105] CS703 thread_name=binder:444_1 order=4 allocation_latency=1872 ns
+[   81.774109] CS703 thread_name=binder:444_1 order=4 allocation_latency=1709 ns
+[   81.774113] CS703 thread_name=binder:444_1 order=4 allocation_latency=2563 ns
+[   81.774117] CS703 thread_name=binder:444_1 order=4 allocation_latency=1831 ns
+[   81.774121] CS703 thread_name=binder:444_1 order=4 allocation_latency=2482 ns
+[   81.774125] CS703 thread_name=binder:444_1 order=4 allocation_latency=2360 ns
+[   81.774701] CS703 thread_name=input_engine_wo order=1 allocation_latency=895 ns
+[   81.774783] CS703 thread_name=input_engine_wo order=1 allocation_latency=529 ns
+[   81.774784] CS703 thread_name=surfaceflinger order=1 allocation_latency=1628 ns
+[   81.774857] CS703 thread_name=input_engine_wo order=1 allocation_latency=448 ns
+[   81.775051] CS703 thread_name=input_engine_wo order=1 allocation_latency=854 ns
+[   81.775234] CS703 thread_name=input_engine_wo order=1 allocation_latency=1017 ns
+[   81.775328] CS703 thread_name=input_engine_wo order=1 allocation_latency=692 ns
+[   81.776319] CS703 thread_name=input_engine_wo order=1 allocation_latency=5981 ns
+[   81.776948] CS703 thread_name=input_engine_wo order=1 allocation_latency=814 ns
+[   81.777816] CS703 thread_name=binder:444_1 order=8 allocation_latency=28157 ns
+[   81.777825] CS703 thread_name=binder:444_1 order=4 allocation_latency=2279 ns
+[   81.777829] CS703 thread_name=binder:444_1 order=4 allocation_latency=1831 ns
+[   81.777833] CS703 thread_name=binder:444_1 order=4 allocation_latency=1791 ns
+[   81.781177] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=977 ns
+[   81.781349] CS703 thread_name=binder:444_1 order=4 allocation_latency=6226 ns
+[   81.781365] CS703 thread_name=binder:444_1 order=4 allocation_latency=2198 ns
+[   81.781373] CS703 thread_name=binder:444_1 order=4 allocation_latency=2035 ns
+[   81.781380] CS703 thread_name=binder:444_1 order=4 allocation_latency=2116 ns
+[   81.781388] CS703 thread_name=binder:444_1 order=4 allocation_latency=2197 ns
+[   81.781395] CS703 thread_name=binder:444_1 order=4 allocation_latency=2116 ns
+[   81.781402] CS703 thread_name=binder:444_1 order=4 allocation_latency=2035 ns
+[   81.781409] CS703 thread_name=binder:444_1 order=4 allocation_latency=2075 ns
+[   81.781420] CS703 thread_name=binder:444_1 order=4 allocation_latency=5778 ns
+[   81.781596] CS703 thread_name=binder:444_1 order=1 allocation_latency=733 ns
+[   81.782766] CS703 thread_name=binder:444_1 order=4 allocation_latency=2889 ns
+[   81.782772] CS703 thread_name=binder:444_1 order=4 allocation_latency=1953 ns
+[   81.782776] CS703 thread_name=binder:444_1 order=4 allocation_latency=2035 ns
+[   81.782780] CS703 thread_name=binder:444_1 order=4 allocation_latency=1953 ns
+[   81.787713] CS703 thread_name=binder:444_1 order=4 allocation_latency=4435 ns
+[   81.787727] CS703 thread_name=binder:444_1 order=4 allocation_latency=2197 ns
+[   81.787731] CS703 thread_name=binder:444_1 order=4 allocation_latency=1953 ns
+[   81.787736] CS703 thread_name=binder:444_1 order=4 allocation_latency=2441 ns
+[   81.788491] CS703 thread_name=Dns_100_10134 order=3 allocation_latency=13143 ns
+[   81.789286] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1668 ns
+[   81.792086] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=448 ns
+[   81.793356] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1017 ns
+[   81.793993] CS703 thread_name=CS_ASYNC_UPLOAD order=1 allocation_latency=936 ns
+[   81.794294] CS703 thread_name=cent.tmgp.sgame order=3 allocation_latency=1668 ns
+[   81.794757] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=813 ns
+[   81.795494] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=733 ns
+[   81.796278] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=569 ns
+[   81.797046] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=448 ns
+[   81.797363] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=529 ns
+[   81.797893] CS703 thread_name=MQTT Con: 080ff order=1 allocation_latency=1384 ns
+[   81.797966] CS703 thread_name=MQTT Con: 080ff order=1 allocation_latency=5493 ns
+[   81.798145] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=529 ns
+[   81.798855] CS703 thread_name=MQTT Snd: 080ff order=3 allocation_latency=2360 ns
+[   81.799374] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=488 ns
+[   81.800316] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=4558 ns
+[   81.800748] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=11271 ns
+[   81.800804] CS703 thread_name=TDM-report-1 order=1 allocation_latency=1221 ns
+[   81.802192] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=488 ns
+[   81.804148] CS703 thread_name=MSDK-Init-1 order=3 allocation_latency=7690 ns
+[   81.804298] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=1750 ns
+[   81.805824] CS703 thread_name=logd.klogd order=2 allocation_latency=3256 ns
+[   81.805958] CS703 thread_name=MSDK-Init-1 order=1 allocation_latency=1098 ns
+[   81.808096] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=895 ns
+[   81.808335] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=570 ns
+[   81.810490] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=6184 ns
+[   81.810652] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=611 ns
+[   81.811864] CS703 thread_name=MSDK-HTTP-4 order=1 allocation_latency=1221 ns
+[   81.812158] CS703 thread_name=MSDK-HTTP-4 order=1 allocation_latency=1465 ns
+[   81.812456] CS703 thread_name=MSDK-HTTP-4 order=3 allocation_latency=2442 ns
+[   81.812573] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=773 ns
+[   81.813092] CS703 thread_name=MSDK-HTTP-5 order=1 allocation_latency=773 ns
+[   81.813191] CS703 thread_name=MSDK-HTTP-5 order=3 allocation_latency=854 ns
+[   81.813219] CS703 thread_name=MSDK-HTTP-4 order=3 allocation_latency=1668 ns
+[   81.813308] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1343 ns
+[   81.813534] CS703 thread_name=MSDK-HTTP-5 order=1 allocation_latency=8098 ns
+[   81.813774] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=1221 ns
+[   81.813777] CS703 thread_name=MSDK-HTTP-5 order=1 allocation_latency=733 ns
+[   81.813818] CS703 thread_name=netd order=1 allocation_latency=407 ns
+[   81.814138] CS703 thread_name=logd.klogd order=1 allocation_latency=13305 ns
+[   81.814426] CS703 thread_name=logd.klogd order=2 allocation_latency=20508 ns
+[   81.814493] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=1546 ns
+[   81.815330] CS703 thread_name=MSDK-HTTP-6 order=3 allocation_latency=1180 ns
+[   81.815523] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=814 ns
+[   81.815559] CS703 thread_name=MSDK-HTTP-6 order=3 allocation_latency=1058 ns
+[   81.816102] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=488 ns
+[   81.816487] CS703 thread_name=MSDK-HTTP-7 order=1 allocation_latency=407 ns
+[   81.816559] CS703 thread_name=MSDK-HTTP-7 order=1 allocation_latency=651 ns
+[   81.816678] CS703 thread_name=MSDK-HTTP-7 order=3 allocation_latency=7121 ns
+[   81.816804] CS703 thread_name=MSDK-HTTP-7 order=3 allocation_latency=936 ns
+[   81.817177] CS703 thread_name=MSDK-Engine-2 order=1 allocation_latency=1099 ns
+[   81.817299] CS703 thread_name=netd order=1 allocation_latency=1465 ns
+[   81.818345] CS703 thread_name=MSDK-HTTP-8 order=3 allocation_latency=1017 ns
+[   81.818533] CS703 thread_name=logd.klogd order=1 allocation_latency=1994 ns
+[   81.818539] CS703 thread_name=MSDK-HTTP-8 order=3 allocation_latency=1099 ns
+[   81.818986] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=977 ns
+[   81.820892] CS703 thread_name=MSDK-HTTP-9 order=3 allocation_latency=1791 ns
+[   81.820955] CS703 thread_name=MSDK-HTTP-9 order=3 allocation_latency=1302 ns
+[   81.822727] CS703 thread_name=MSDK-HTTP-10 order=3 allocation_latency=1058 ns
+[   81.822757] CS703 thread_name=binder:447_5 order=2 allocation_latency=1912 ns
+[   81.822964] CS703 thread_name=logd.klogd order=2 allocation_latency=1993 ns
+[   81.823396] CS703 thread_name=Dns_100_10134 order=3 allocation_latency=2279 ns
+[   81.824850] CS703 thread_name=MSDK-HTTP-4 order=3 allocation_latency=11393 ns
+[   81.825155] CS703 thread_name=MSDK-HTTP-7 order=3 allocation_latency=2970 ns
+[   81.825962] CS703 thread_name=TDM-report-1 order=3 allocation_latency=1547 ns
+[   81.826144] CS703 thread_name=MSDK-HTTP-9 order=3 allocation_latency=1912 ns
+[   81.826516] CS703 thread_name=MSDK-HTTP-5 order=3 allocation_latency=1587 ns
+[   81.826763] CS703 thread_name=MSDK-HTTP-6 order=3 allocation_latency=3255 ns
+[   81.827322] CS703 thread_name=MSDK-HTTP-8 order=3 allocation_latency=2482 ns
+[   81.827572] CS703 thread_name=MSDK-HTTP-9 order=1 allocation_latency=15381 ns
+[   81.827740] CS703 thread_name=MSDK-HTTP-10 order=3 allocation_latency=2278 ns
+[   81.828503] CS703 thread_name=MSDK-HTTP-10 order=1 allocation_latency=1261 ns
+[   81.829071] CS703 thread_name=MSDK-HTTP-11 order=1 allocation_latency=1465 ns
+[   81.829394] CS703 thread_name=MSDK-HTTP-11 order=3 allocation_latency=1221 ns
+[   81.830832] CS703 thread_name=Dns_100_10134 order=3 allocation_latency=1668 ns
+[   81.831486] CS703 thread_name=MSDK-HTTP-11 order=3 allocation_latency=2483 ns
+[   81.849127] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=8911 ns
+[   81.870368] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=8260 ns
+[   81.873937] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=6795 ns
+[   81.948460] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=6266 ns
+[   81.948516] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948557] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.948600] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948643] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948682] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1343 ns
+[   81.948720] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948761] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948803] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.948842] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.948880] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=855 ns
+[   81.948924] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.948962] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.949001] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949042] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949083] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=814 ns
+[   81.949121] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.949159] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=855 ns
+[   81.949200] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=733 ns
+[   81.949239] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949278] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949318] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1872 ns
+[   81.949357] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=773 ns
+[   81.949396] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=854 ns
+[   81.949435] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=976 ns
+[   81.949473] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.949512] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.949556] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949594] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.949633] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.949712] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=448 ns
+[   81.949755] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=448 ns
+[   81.949793] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.949831] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.949869] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.949908] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.949944] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=611 ns
+[   81.949981] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.950021] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.950059] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950096] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=569 ns
+[   81.950136] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950176] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=773 ns
+[   81.950216] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=611 ns
+[   81.950257] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.950296] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950333] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.950370] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950409] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.950450] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=855 ns
+[   81.950485] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950521] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.950558] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.950595] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.950635] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.950673] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=733 ns
+[   81.950710] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.950746] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.950783] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.950823] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.950861] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=732 ns
+[   81.950898] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=528 ns
+[   81.950935] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=326 ns
+[   81.950977] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=5045 ns
+[   81.951016] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=366 ns
+[   81.951055] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951093] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=325 ns
+[   81.951130] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=326 ns
+[   81.951166] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.951202] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1221 ns
+[   81.951239] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951278] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951317] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.951356] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.951395] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.951522] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951684] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.951727] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=569 ns
+[   81.951764] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951800] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951838] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=366 ns
+[   81.951875] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951912] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.951950] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.951986] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=366 ns
+[   81.952022] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=489 ns
+[   81.952061] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.952099] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.952136] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.952172] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.952209] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=814 ns
+[   81.952249] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.952286] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.952325] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.952367] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=488 ns
+[   81.952405] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=1221 ns
+[   81.952443] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.952478] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   81.952513] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.952552] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.952590] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=896 ns
+[   81.952627] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=610 ns
+[   81.952662] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=773 ns
+[   81.952697] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=326 ns
+[   81.952736] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=732 ns
+[   81.952772] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.952931] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.953092] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953129] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953164] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953254] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=447 ns
+[   81.953292] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.953328] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953365] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953402] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=611 ns
+[   81.953436] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=447 ns
+[   81.953470] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=448 ns
+[   81.953506] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=651 ns
+[   81.953541] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.953576] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.953611] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953665] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=528 ns
+[   81.953703] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=569 ns
+[   81.953741] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=529 ns
+[   81.953823] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.954335] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=570 ns
+[   81.954406] CS703 thread_name=Thread-44 order=3 allocation_latency=1790 ns
+[   81.959114] CS703 thread_name=MSDK-HTTP-11 order=1 allocation_latency=5697 ns
+[   81.964178] CS703 thread_name=MSDK-HTTP-6 order=1 allocation_latency=16643 ns
+[   81.964697] CS703 thread_name=MSDK-HTTP-7 order=1 allocation_latency=9522 ns
+[   81.990707] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=10132 ns
+[   82.001321] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=977 ns
+[   82.012601] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1018 ns
+[   82.033102] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=855 ns
+[   82.038769] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=11271 ns
+[   82.066059] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=9277 ns
+[   82.070785] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=8911 ns
+[   82.071394] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=6958 ns
+[   82.079589] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=7080 ns
+[   82.092775] CS703 thread_name=Thread-44 order=3 allocation_latency=11108 ns
+[   82.110388] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1017 ns
+[   82.135018] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1139 ns
+[   82.138101] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=976 ns
+[   82.154735] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=692 ns
+[   82.160364] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1017 ns
+[   82.188678] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1180 ns
+[   82.220162] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1302 ns
+[   82.247067] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=936 ns
+[   82.274320] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1099 ns
+[   82.298543] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1099 ns
+[   82.331991] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=895 ns
+[   82.363176] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=936 ns
+[   82.390357] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=976 ns
+[   82.418975] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=936 ns
+[   82.448789] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=935 ns
+[   82.473692] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=976 ns
+[   82.502328] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1098 ns
+[   82.532356] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=977 ns
+[   82.557709] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=855 ns
+[   82.581867] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1098 ns
+[   82.604375] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=855 ns
+[   82.625226] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1546 ns
+[   82.648290] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1262 ns
+[   82.703860] CS703 thread_name=cent.tmgp.sgame order=3 allocation_latency=10783 ns
+[   82.710268] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=1221 ns
+[   82.774687] CS703 thread_name=cent.tmgp.sgame order=2 allocation_latency=9766 ns
+[   82.781186] CS703 thread_name=specialhttpdns- order=3 allocation_latency=12981 ns
+[   82.873510] CS703 thread_name=Thread-65 order=3 allocation_latency=11027 ns
+[   82.875412] CS703 thread_name=MSDK-HTTP-12 order=1 allocation_latency=25838 ns
+[   82.875955] CS703 thread_name=MSDK-HTTP-12 order=3 allocation_latency=2563 ns
+[   83.029355] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=37842 ns
+[   83.029508] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3133 ns
+[   83.034783] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1261 ns
+[   83.034873] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=733 ns
+[   83.041817] CS703 thread_name=grep order=1 allocation_latency=12370 ns
+[   83.042347] CS703 thread_name=grep order=1 allocation_latency=569 ns
+[   83.043168] CS703 thread_name=grep order=1 allocation_latency=651 ns
+[   83.043986] CS703 thread_name=grep order=1 allocation_latency=1302 ns
+[   83.044655] CS703 thread_name=grep order=1 allocation_latency=1139 ns
+[   83.045000] CS703 thread_name=grep order=1 allocation_latency=855 ns
+[   83.045224] CS703 thread_name=grep order=1 allocation_latency=569 ns
+[   83.045359] CS703 thread_name=grep order=1 allocation_latency=773 ns
+[   83.045424] CS703 thread_name=grep order=1 allocation_latency=489 ns
+[   83.045490] CS703 thread_name=grep order=1 allocation_latency=813 ns
+[   83.045549] CS703 thread_name=grep order=1 allocation_latency=610 ns
+[   83.045609] CS703 thread_name=grep order=1 allocation_latency=529 ns
+[   83.045809] CS703 thread_name=grep order=1 allocation_latency=488 ns
+[   83.046510] CS703 thread_name=grep order=1 allocation_latency=733 ns
+[   83.046583] CS703 thread_name=grep order=1 allocation_latency=569 ns
+[   83.046822] CS703 thread_name=grep order=1 allocation_latency=651 ns
+[   83.047023] CS703 thread_name=grep order=1 allocation_latency=1546 ns
+[   83.047666] CS703 thread_name=grep order=1 allocation_latency=814 ns
+[   83.048612] CS703 thread_name=shell svc 5131 order=1 allocation_latency=29785 ns
+[   83.048925] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2605 ns
+[   83.050115] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=12614 ns
+[   83.050173] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1058 ns
+[   83.055546] CS703 thread_name=RenderThread order=1 allocation_latency=1425 ns
+[   83.055620] CS703 thread_name=cent.tmgp.sgame order=1 allocation_latency=5697 ns
+[   83.069521] CS703 thread_name=RenderThread order=1 allocation_latency=896 ns
+[   83.080931] CS703 thread_name=RenderThread order=1 allocation_latency=1302 ns
+[   83.081170] CS703 thread_name=RenderThread order=2 allocation_latency=9562 ns
+[   83.081257] CS703 thread_name=RenderThread order=1 allocation_latency=651 ns
+[   83.081548] CS703 thread_name=RenderThread order=1 allocation_latency=610 ns
+[   83.081585] CS703 thread_name=RenderThread order=1 allocation_latency=814 ns
+[   83.081615] CS703 thread_name=RenderThread order=1 allocation_latency=732 ns
+[   83.081646] CS703 thread_name=RenderThread order=1 allocation_latency=732 ns
+[   83.081697] CS703 thread_name=RenderThread order=1 allocation_latency=814 ns
+[   83.081731] CS703 thread_name=RenderThread order=1 allocation_latency=1139 ns
+[   83.081764] CS703 thread_name=RenderThread order=1 allocation_latency=651 ns
+[   83.081795] CS703 thread_name=RenderThread order=1 allocation_latency=610 ns
+[   83.081825] CS703 thread_name=RenderThread order=1 allocation_latency=610 ns
+[   83.081855] CS703 thread_name=RenderThread order=1 allocation_latency=895 ns
+[   83.081887] CS703 thread_name=RenderThread order=1 allocation_latency=773 ns
+[   83.081918] CS703 thread_name=RenderThread order=1 allocation_latency=1302 ns
+[   83.081949] CS703 thread_name=RenderThread order=1 allocation_latency=610 ns
+[   83.081978] CS703 thread_name=RenderThread order=1 allocation_latency=570 ns
+[   83.082008] CS703 thread_name=RenderThread order=1 allocation_latency=1058 ns
+[   83.082039] CS703 thread_name=RenderThread order=1 allocation_latency=936 ns
+[   83.082068] CS703 thread_name=RenderThread order=1 allocation_latency=489 ns
+[   83.082098] CS703 thread_name=RenderThread order=1 allocation_latency=611 ns
+[   83.082127] CS703 thread_name=RenderThread order=1 allocation_latency=773 ns
+[   83.082157] CS703 thread_name=RenderThread order=1 allocation_latency=773 ns
+[   83.082187] CS703 thread_name=RenderThread order=1 allocation_latency=448 ns
+[   83.082217] CS703 thread_name=RenderThread order=1 allocation_latency=529 ns
+[   83.082247] CS703 thread_name=RenderThread order=1 allocation_latency=448 ns
+[   83.082277] CS703 thread_name=RenderThread order=1 allocation_latency=895 ns
+[   83.082307] CS703 thread_name=RenderThread order=1 allocation_latency=1058 ns
+[   83.082339] CS703 thread_name=RenderThread order=1 allocation_latency=854 ns
+[   83.082368] CS703 thread_name=RenderThread order=1 allocation_latency=692 ns
+[   83.082399] CS703 thread_name=RenderThread order=1 allocation_latency=1709 ns
+[   83.082427] CS703 thread_name=RenderThread order=1 allocation_latency=936 ns
+[   83.082459] CS703 thread_name=RenderThread order=1 allocation_latency=976 ns
+[   83.082489] CS703 thread_name=RenderThread order=1 allocation_latency=732 ns
+[   83.082520] CS703 thread_name=RenderThread order=1 allocation_latency=528 ns
+[   83.082552] CS703 thread_name=RenderThread order=1 allocation_latency=610 ns
+[   83.082582] CS703 thread_name=RenderThread order=1 allocation_latency=814 ns
+[   83.082611] CS703 thread_name=RenderThread order=1 allocation_latency=936 ns
+[   83.082642] CS703 thread_name=RenderThread order=1 allocation_latency=895 ns
+[   83.082674] CS703 thread_name=RenderThread order=1 allocation_latency=1343 ns
+[   83.082704] CS703 thread_name=RenderThread order=1 allocation_latency=651 ns
+[   83.082734] CS703 thread_name=RenderThread order=1 allocation_latency=1424 ns
+[   83.082763] CS703 thread_name=RenderThread order=1 allocation_latency=854 ns
+[   83.082794] CS703 thread_name=RenderThread order=1 allocation_latency=1709 ns
+[   83.083474] CS703 thread_name=RenderThread order=1 allocation_latency=447 ns
+[   83.084369] CS703 thread_name=RenderThread order=1 allocation_latency=529 ns
+[   83.084610] CS703 thread_name=RenderThread order=1 allocation_latency=10498 ns
+[   83.092950] CS703 thread_name=android.fg order=1 allocation_latency=3174 ns
+[   83.094661] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=21118 ns
+[   83.097304] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=69702 ns
+[   83.097405] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1627 ns
+[   83.112572] CS703 thread_name=Thread-65 order=3 allocation_latency=17294 ns
+[   83.117604] CS703 thread_name=binder:444_1 order=8 allocation_latency=41951 ns
+[   83.135279] CS703 thread_name=UnityMain order=1 allocation_latency=19409 ns
+[   83.135810] CS703 thread_name=binder:447_4 order=3 allocation_latency=13997 ns
+[   83.136614] CS703 thread_name=UnityMain order=1 allocation_latency=1383 ns
+[   83.137123] CS703 thread_name=protocalManager order=3 allocation_latency=2929 ns
+[   83.151871] CS703 thread_name=binder:444_2 order=1 allocation_latency=935 ns
+[   83.154668] CS703 thread_name=UnityMain order=3 allocation_latency=12980 ns
+[   83.155091] CS703 thread_name=UnityMain order=3 allocation_latency=12980 ns
+[   83.162424] CS703 thread_name=UnityMain order=1 allocation_latency=2319 ns
+[   83.169138] CS703 thread_name=UnityMain order=1 allocation_latency=1831 ns
+[   83.175939] CS703 thread_name=UnityMain order=2 allocation_latency=1709 ns
+[   83.180447] CS703 thread_name=UnityMain order=2 allocation_latency=1139 ns
+[   83.184321] CS703 thread_name=binder:444_1 order=8 allocation_latency=42725 ns
+[   83.187038] CS703 thread_name=UnityMain order=2 allocation_latency=1342 ns
+[   83.192602] CS703 thread_name=UnityMain order=2 allocation_latency=1018 ns
+[   83.197474] CS703 thread_name=UnityMain order=2 allocation_latency=1546 ns
+[   83.204559] CS703 thread_name=UnityMain order=2 allocation_latency=11637 ns
+[   83.209275] CS703 thread_name=UnityMain order=2 allocation_latency=1058 ns
+[   83.498426] CS703 thread_name=UnityMain order=1 allocation_latency=19898 ns
+[   83.515902] CS703 thread_name=UnityMain order=2 allocation_latency=8993 ns
+[   83.591967] CS703 thread_name=Thread-68 order=2 allocation_latency=20630 ns
+[   83.626700] CS703 thread_name=UnityMain order=2 allocation_latency=10946 ns
+[   83.643672] CS703 thread_name=UnityMain order=2 allocation_latency=2442 ns
+[   83.664907] CS703 thread_name=UnityMain order=2 allocation_latency=1872 ns
+[   83.670718] CS703 thread_name=UnityMain order=2 allocation_latency=1912 ns
+[   83.677976] CS703 thread_name=UnityMain order=1 allocation_latency=9034 ns
+[   83.693678] CS703 thread_name=queued-work-loo order=2 allocation_latency=1994 ns
+[   83.718366] CS703 thread_name=UnityMain order=2 allocation_latency=2726 ns
+[   83.758310] CS703 thread_name=UnityMain order=2 allocation_latency=2157 ns
+[   83.780867] CS703 thread_name=UnityMain order=2 allocation_latency=1628 ns
+[   83.820039] CS703 thread_name=UnityMain order=2 allocation_latency=2075 ns
+[   83.946328] CS703 thread_name=UnityMain order=2 allocation_latency=1139 ns
+[   84.007609] CS703 thread_name=UnityMain order=2 allocation_latency=3133 ns
+[   84.109873] CS703 thread_name=UnityMain order=1 allocation_latency=14770 ns
+[   84.113639] CS703 thread_name=UnityMain order=1 allocation_latency=976 ns
+[   84.117868] CS703 thread_name=UnityMain order=1 allocation_latency=855 ns
+[   84.121343] CS703 thread_name=UnityMain order=1 allocation_latency=1628 ns
+[   84.123144] CS703 thread_name=UnityMain order=1 allocation_latency=976 ns
+[   84.124962] CS703 thread_name=UnityMain order=1 allocation_latency=1343 ns
+[   84.130558] CS703 thread_name=UnityMain order=1 allocation_latency=854 ns
+[   84.133212] CS703 thread_name=UnityMain order=3 allocation_latency=16561 ns
+[   84.137388] CS703 thread_name=specialhttpdns- order=3 allocation_latency=20183 ns
+[   84.142060] CS703 thread_name=AMS-IO1-thread- order=1 allocation_latency=24739 ns
+[   84.166795] CS703 thread_name=wpa_supplicant order=3 allocation_latency=8220 ns
+[   84.186092] CS703 thread_name=MSDK-Engine-3 order=1 allocation_latency=19165 ns
+[   84.188002] CS703 thread_name=MSDK-HTTP-13 order=1 allocation_latency=36051 ns
+[   84.188847] CS703 thread_name=MSDK-HTTP-13 order=3 allocation_latency=4598 ns
+[   84.190342] CS703 thread_name=GThreadProcess order=1 allocation_latency=10132 ns
+[   84.199364] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=2441 ns
+[   84.204400] CS703 thread_name=mali-mem-purge order=1 allocation_latency=16561 ns
+[   84.204731] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=2319 ns
+[   84.306985] CS703 thread_name=UnityMain order=1 allocation_latency=24130 ns
+[   84.307555] CS703 thread_name=UnityMain order=3 allocation_latency=2157 ns
+[   84.307603] CS703 thread_name=UnityMain order=1 allocation_latency=1628 ns
+[   84.307896] CS703 thread_name=UnityMain order=3 allocation_latency=2889 ns
+[   84.308107] CS703 thread_name=UnityMain order=1 allocation_latency=1220 ns
+[   84.308931] CS703 thread_name=UnityMain order=3 allocation_latency=2197 ns
+[   84.308965] CS703 thread_name=UnityMain order=2 allocation_latency=2644 ns
+[   84.312350] CS703 thread_name=UnityMain order=1 allocation_latency=1505 ns
+[   84.316312] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=2278 ns
+[   84.317810] CS703 thread_name=UnityMain order=1 allocation_latency=1587 ns
+[   84.320429] CS703 thread_name=UnityMain order=1 allocation_latency=529 ns
+[   84.320479] CS703 thread_name=UnityMain order=1 allocation_latency=1018 ns
+[   84.320525] CS703 thread_name=UnityMain order=1 allocation_latency=1058 ns
+[   84.320575] CS703 thread_name=UnityMain order=1 allocation_latency=936 ns
+[   84.320973] CS703 thread_name=UnityMain order=1 allocation_latency=813 ns
+[   84.321287] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=2930 ns
+[   84.321737] CS703 thread_name=UnityMain order=1 allocation_latency=610 ns
+[   84.326011] CS703 thread_name=UnityMain order=1 allocation_latency=895 ns
+[   84.339616] CS703 thread_name=MSDK-HTTP-13 order=1 allocation_latency=1587 ns
+[   84.349400] CS703 thread_name=UnityMain order=1 allocation_latency=6958 ns
+[   84.357057] CS703 thread_name=UnityMain order=1 allocation_latency=1709 ns
+[   84.360176] CS703 thread_name=UnityMain order=1 allocation_latency=1505 ns
+[   84.362260] CS703 thread_name=UnityMain order=1 allocation_latency=1424 ns
+[   84.362364] CS703 thread_name=UnityMain order=1 allocation_latency=1058 ns
+[   84.364294] CS703 thread_name=UnityMain order=1 allocation_latency=1139 ns
+[   84.366255] CS703 thread_name=UnityMain order=1 allocation_latency=1750 ns
+[   84.366572] CS703 thread_name=UnityMain order=1 allocation_latency=1587 ns
+[   84.366703] CS703 thread_name=UnityMain order=1 allocation_latency=1424 ns
+[   84.367784] CS703 thread_name=UnityMain order=1 allocation_latency=2564 ns
+[   84.368772] CS703 thread_name=UnityMain order=1 allocation_latency=1261 ns
+[   84.370035] CS703 thread_name=UnityMain order=1 allocation_latency=2483 ns
+[   84.370701] CS703 thread_name=logcat order=3 allocation_latency=34627 ns
+[   84.370860] CS703 thread_name=UnityMain order=1 allocation_latency=2441 ns
+[   84.371116] CS703 thread_name=logcat order=3 allocation_latency=3581 ns
+[   84.371444] CS703 thread_name=logcat order=3 allocation_latency=3255 ns
+[   84.371668] CS703 thread_name=UnityMain order=1 allocation_latency=1221 ns
+[   84.371708] CS703 thread_name=logcat order=3 allocation_latency=2970 ns
+[   84.371955] CS703 thread_name=logcat order=3 allocation_latency=2971 ns
+[   84.372182] CS703 thread_name=logcat order=3 allocation_latency=2889 ns
+[   84.372427] CS703 thread_name=logcat order=3 allocation_latency=2889 ns
+[   84.372501] CS703 thread_name=UnityMain order=1 allocation_latency=1587 ns
+[   84.372630] CS703 thread_name=logcat order=3 allocation_latency=2929 ns
+[   84.372871] CS703 thread_name=logcat order=3 allocation_latency=3784 ns
+[   84.373113] CS703 thread_name=logcat order=3 allocation_latency=2848 ns
+[   84.373247] CS703 thread_name=UnityMain order=1 allocation_latency=2075 ns
+[   84.373350] CS703 thread_name=logcat order=3 allocation_latency=2767 ns
+[   84.373598] CS703 thread_name=logcat order=3 allocation_latency=2808 ns
+[   84.373882] CS703 thread_name=logcat order=3 allocation_latency=3865 ns
+[   84.374107] CS703 thread_name=logcat order=3 allocation_latency=2971 ns
+[   84.374202] CS703 thread_name=UnityMain order=1 allocation_latency=1872 ns
+[   84.374326] CS703 thread_name=logcat order=3 allocation_latency=3784 ns
+[   84.374501] CS703 thread_name=logcat order=3 allocation_latency=3378 ns
+[   84.374669] CS703 thread_name=logcat order=3 allocation_latency=2848 ns
+[   84.374848] CS703 thread_name=logcat order=3 allocation_latency=2808 ns
+[   84.375017] CS703 thread_name=logcat order=3 allocation_latency=3540 ns
+[   84.375150] CS703 thread_name=UnityMain order=1 allocation_latency=1505 ns
+[   84.375207] CS703 thread_name=logcat order=3 allocation_latency=2889 ns
+[   84.375351] CS703 thread_name=logcat order=3 allocation_latency=2889 ns
+[   84.375483] CS703 thread_name=logcat order=3 allocation_latency=2848 ns
+[   84.375620] CS703 thread_name=logcat order=3 allocation_latency=3866 ns
+[   84.375824] CS703 thread_name=logcat order=3 allocation_latency=3011 ns
+[   84.376053] CS703 thread_name=logcat order=3 allocation_latency=4069 ns
+[   84.376288] CS703 thread_name=logcat order=3 allocation_latency=3011 ns
+[   84.376500] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.376713] CS703 thread_name=logcat order=3 allocation_latency=2767 ns
+[   84.376896] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.376996] CS703 thread_name=UnityMain order=1 allocation_latency=23925 ns
+[   84.377104] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.377333] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.377553] CS703 thread_name=logcat order=3 allocation_latency=3011 ns
+[   84.377851] CS703 thread_name=logcat order=3 allocation_latency=3907 ns
+[   84.377918] CS703 thread_name=UnityMain order=1 allocation_latency=1912 ns
+[   84.378105] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.379173] CS703 thread_name=logcat order=3 allocation_latency=4883 ns
+[   84.379398] CS703 thread_name=UnityMain order=1 allocation_latency=896 ns
+[   84.379493] CS703 thread_name=logcat order=3 allocation_latency=2727 ns
+[   84.379739] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.379962] CS703 thread_name=UnityMain order=3 allocation_latency=3336 ns
+[   84.379979] CS703 thread_name=logcat order=3 allocation_latency=2726 ns
+[   84.380196] CS703 thread_name=UnityMain order=1 allocation_latency=1750 ns
+[   84.380385] CS703 thread_name=logcat order=3 allocation_latency=3662 ns
+[   84.380502] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.380595] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.380719] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.380928] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.381124] CS703 thread_name=logcat order=3 allocation_latency=2930 ns
+[   84.381311] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.381496] CS703 thread_name=UnityMain order=1 allocation_latency=1221 ns
+[   84.381541] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.381802] CS703 thread_name=logcat order=3 allocation_latency=3052 ns
+[   84.382014] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.382205] CS703 thread_name=logcat order=3 allocation_latency=3418 ns
+[   84.382367] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.382503] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.382668] CS703 thread_name=logd.reader.per order=2 allocation_latency=25879 ns
+[   84.382742] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.382991] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.383236] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.383399] CS703 thread_name=UnityMain order=1 allocation_latency=2035 ns
+[   84.383448] CS703 thread_name=logcat order=3 allocation_latency=2644 ns
+[   84.383612] CS703 thread_name=logcat order=3 allocation_latency=3214 ns
+[   84.383761] CS703 thread_name=logcat order=3 allocation_latency=2685 ns
+[   84.383907] CS703 thread_name=logcat order=3 allocation_latency=2726 ns
+[   84.383957] CS703 thread_name=UnityMain order=2 allocation_latency=20589 ns
+[   84.384058] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.384247] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.384399] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.384559] CS703 thread_name=logcat order=3 allocation_latency=3296 ns
+[   84.384711] CS703 thread_name=logcat order=3 allocation_latency=2727 ns
+[   84.384859] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.385005] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.385153] CS703 thread_name=logcat order=3 allocation_latency=2807 ns
+[   84.386050] CS703 thread_name=UnityMain order=1 allocation_latency=4314 ns
+[   84.386356] CS703 thread_name=logcat order=3 allocation_latency=37516 ns
+[   84.386870] CS703 thread_name=logcat order=3 allocation_latency=3336 ns
+[   84.387033] CS703 thread_name=logcat order=3 allocation_latency=3011 ns
+[   84.387145] CS703 thread_name=logcat order=3 allocation_latency=2727 ns
+[   84.387350] CS703 thread_name=logcat order=3 allocation_latency=2644 ns
+[   84.387554] CS703 thread_name=logcat order=3 allocation_latency=2685 ns
+[   84.387746] CS703 thread_name=logcat order=3 allocation_latency=2644 ns
+[   84.387895] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.388047] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.388230] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.388431] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.388622] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.388815] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.389030] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.389244] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.389446] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.389639] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.389847] CS703 thread_name=decon0_kthread order=2 allocation_latency=5372 ns
+[   84.390134] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.390344] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.390573] CS703 thread_name=logcat order=3 allocation_latency=3377 ns
+[   84.390829] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.391137] CS703 thread_name=logcat order=3 allocation_latency=2970 ns
+[   84.391342] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.391542] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.391793] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.391993] CS703 thread_name=logcat order=3 allocation_latency=3133 ns
+[   84.392150] CS703 thread_name=logd.reader.per order=2 allocation_latency=4882 ns
+[   84.392205] CS703 thread_name=logcat order=3 allocation_latency=2522 ns
+[   84.392369] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.392540] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.392720] CS703 thread_name=UnityMain order=1 allocation_latency=1791 ns
+[   84.392728] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.392871] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.393067] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.394037] CS703 thread_name=logd.reader.per order=2 allocation_latency=24048 ns
+[   84.394316] CS703 thread_name=logcat order=3 allocation_latency=4517 ns
+[   84.394557] CS703 thread_name=logcat order=3 allocation_latency=2848 ns
+[   84.394773] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.394992] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.395210] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.395413] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.395606] CS703 thread_name=logcat order=3 allocation_latency=2644 ns
+[   84.395822] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.395989] CS703 thread_name=logcat order=3 allocation_latency=2522 ns
+[   84.396149] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.396341] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.396476] CS703 thread_name=logcat order=3 allocation_latency=2482 ns
+[   84.396667] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.396929] CS703 thread_name=logcat order=3 allocation_latency=2686 ns
+[   84.397134] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.397316] CS703 thread_name=logcat order=3 allocation_latency=2685 ns
+[   84.397593] CS703 thread_name=logcat order=3 allocation_latency=3296 ns
+[   84.397690] CS703 thread_name=logd.reader.per order=2 allocation_latency=4435 ns
+[   84.397829] CS703 thread_name=logcat order=3 allocation_latency=3947 ns
+[   84.398025] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.398238] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.398411] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.398570] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.398751] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.398935] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.399114] CS703 thread_name=logcat order=3 allocation_latency=2645 ns
+[   84.399131] CS703 thread_name=UnityMain order=1 allocation_latency=2075 ns
+[   84.399284] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.399449] CS703 thread_name=logcat order=3 allocation_latency=2563 ns
+[   84.399642] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.399812] CS703 thread_name=logcat order=3 allocation_latency=2523 ns
+[   84.400022] CS703 thread_name=logcat order=3 allocation_latency=2564 ns
+[   84.400221] CS703 thread_name=logcat order=3 allocation_latency=2604 ns
+[   84.400421] CS703 thread_name=logcat order=3 allocation_latency=3337 ns
+[   84.401554] CS703 thread_name=logcat order=3 allocation_latency=4639 ns
+[   84.402469] CS703 thread_name=logd.reader.per order=2 allocation_latency=4313 ns
+[   84.402546] CS703 thread_name=UnityMain order=1 allocation_latency=1628 ns
+[   84.402562] CS703 thread_name=UnityMain order=3 allocation_latency=2808 ns
+[   84.404549] CS703 thread_name=UnityMain order=1 allocation_latency=2320 ns
+[   84.404565] CS703 thread_name=UnityMain order=3 allocation_latency=2848 ns
+[   84.405067] CS703 thread_name=logcat order=1 allocation_latency=27384 ns
+[   84.406628] CS703 thread_name=UnityMain order=1 allocation_latency=2156 ns
+[   84.406644] CS703 thread_name=UnityMain order=3 allocation_latency=2319 ns
+[   84.406685] CS703 thread_name=UnityMain order=3 allocation_latency=2523 ns
+[   84.407669] CS703 thread_name=UnityMain order=3 allocation_latency=2889 ns
+[   84.407686] CS703 thread_name=UnityMain order=1 allocation_latency=1465 ns
+[   84.408684] CS703 thread_name=UnityMain order=1 allocation_latency=2929 ns
+[   84.410244] CS703 thread_name=UnityMain order=1 allocation_latency=1180 ns
+[   84.416923] CS703 thread_name=UnityMain order=2 allocation_latency=1912 ns
+[   84.422631] CS703 thread_name=UnityMain order=1 allocation_latency=2238 ns
+[   84.426730] CS703 thread_name=UnityMain order=2 allocation_latency=2767 ns
+[   84.435538] CS703 thread_name=UnityMain order=1 allocation_latency=7975 ns
+[   84.436103] CS703 thread_name=UnityMain order=1 allocation_latency=9440 ns
+[   84.437344] CS703 thread_name=UnityMain order=2 allocation_latency=10091 ns
+[   84.446938] CS703 thread_name=UnityMain order=2 allocation_latency=1262 ns
+[   84.463436] CS703 thread_name=UnityMain order=2 allocation_latency=21444 ns
+[   84.612889] CS703 thread_name=dmd order=1 allocation_latency=6063 ns
+[   84.612997] CS703 thread_name=dmd order=1 allocation_latency=2156 ns
+[   84.613110] CS703 thread_name=dmd order=1 allocation_latency=2156 ns
+[   84.613209] CS703 thread_name=dmd order=1 allocation_latency=2401 ns
+[   84.613234] CS703 thread_name=dmd order=3 allocation_latency=3703 ns
+[   84.613317] CS703 thread_name=dmd order=1 allocation_latency=1872 ns
+[   84.615530] CS703 thread_name=dmd order=1 allocation_latency=5371 ns
+[   84.615638] CS703 thread_name=dmd order=1 allocation_latency=2930 ns
+[   84.615729] CS703 thread_name=dmd order=3 allocation_latency=3296 ns
+[   84.615751] CS703 thread_name=dmd order=1 allocation_latency=1709 ns
+[   84.615846] CS703 thread_name=dmd order=1 allocation_latency=2400 ns
+[   84.615890] CS703 thread_name=dmd order=3 allocation_latency=2604 ns
+[   84.615957] CS703 thread_name=dmd order=1 allocation_latency=1912 ns
+[   84.618106] CS703 thread_name=dmd order=3 allocation_latency=4964 ns
+[   84.618154] CS703 thread_name=dmd order=1 allocation_latency=2156 ns
+[   84.618207] CS703 thread_name=dmd order=3 allocation_latency=2929 ns
+[   84.618269] CS703 thread_name=dmd order=1 allocation_latency=2441 ns
+[   84.618359] CS703 thread_name=dmd order=3 allocation_latency=2929 ns
+[   84.618405] CS703 thread_name=dmd order=1 allocation_latency=2035 ns
+[   84.618461] CS703 thread_name=dmd order=3 allocation_latency=2726 ns
+[   84.618517] CS703 thread_name=dmd order=1 allocation_latency=2889 ns
+[   84.618651] CS703 thread_name=dmd order=1 allocation_latency=2238 ns
+[   84.618674] CS703 thread_name=dmd order=3 allocation_latency=2726 ns
+[   84.618797] CS703 thread_name=dmd order=3 allocation_latency=3093 ns
+[   84.618841] CS703 thread_name=dmd order=1 allocation_latency=1831 ns
+[   84.620524] CS703 thread_name=dmd order=1 allocation_latency=2645 ns
+[   84.620604] CS703 thread_name=dmd order=3 allocation_latency=3052 ns
+[   84.620623] CS703 thread_name=dmd order=3 allocation_latency=2604 ns
+[   84.620659] CS703 thread_name=dmd order=1 allocation_latency=1790 ns
+[   84.620754] CS703 thread_name=dmd order=1 allocation_latency=1994 ns
+[   84.620778] CS703 thread_name=dmd order=2 allocation_latency=1994 ns
+[   84.620860] CS703 thread_name=dmd order=1 allocation_latency=1546 ns
+[   84.620886] CS703 thread_name=dmd order=3 allocation_latency=2482 ns
+[   84.620904] CS703 thread_name=dmd order=3 allocation_latency=2522 ns
+[   84.620981] CS703 thread_name=dmd order=1 allocation_latency=1831 ns
+[   84.621031] CS703 thread_name=dmd order=2 allocation_latency=2075 ns
+[   84.621086] CS703 thread_name=dmd order=1 allocation_latency=1709 ns
+[   84.621131] CS703 thread_name=dmd order=3 allocation_latency=2523 ns
+[   84.621172] CS703 thread_name=dmd order=3 allocation_latency=2604 ns
+[   84.621205] CS703 thread_name=dmd order=1 allocation_latency=1872 ns
+[   84.621292] CS703 thread_name=dmd order=1 allocation_latency=1953 ns
+[   84.621323] CS703 thread_name=dmd order=2 allocation_latency=2157 ns
+[   84.621341] CS703 thread_name=dmd order=3 allocation_latency=2563 ns
+[   84.621414] CS703 thread_name=dmd order=1 allocation_latency=1872 ns
+[   84.621448] CS703 thread_name=dmd order=3 allocation_latency=2808 ns
+[   84.623834] CS703 thread_name=UnityMain order=3 allocation_latency=13428 ns
+[   84.624088] CS703 thread_name=UnityMain order=3 allocation_latency=1343 ns
+[   84.632671] CS703 thread_name=UnityMain order=1 allocation_latency=9603 ns
+[   84.632832] CS703 thread_name=UnityMain order=1 allocation_latency=1424 ns
+[   84.632931] CS703 thread_name=UnityMain order=1 allocation_latency=8219 ns
+[   84.639298] CS703 thread_name=UnityMain order=3 allocation_latency=1668 ns
+[   84.659721] CS703 thread_name=UnityMain order=2 allocation_latency=9155 ns
+[   84.683115] CS703 thread_name=UnityMain order=2 allocation_latency=1587 ns
+[   84.684823] CS703 thread_name=Thread-74 order=3 allocation_latency=18677 ns
+[   84.738352] CS703 thread_name=UnityMain order=2 allocation_latency=1628 ns
+[   84.848318] CS703 thread_name=f2fs_ckpt-254:4 order=2 allocation_latency=37883 ns
+[   84.879785] CS703 thread_name=binder:447_4 order=3 allocation_latency=4110 ns
+[   84.890853] CS703 thread_name=beacon-thread-2 order=3 allocation_latency=14852 ns
+[   84.907644] CS703 thread_name=beacon-thread-3 order=3 allocation_latency=4394 ns
+[   84.912670] CS703 thread_name=Thread-78 order=3 allocation_latency=7813 ns
+[   84.938198] CS703 thread_name=queued-work-loo order=2 allocation_latency=71492 ns
+[   84.959993] CS703 thread_name=Thread-79 order=3 allocation_latency=29785 ns
+[   84.961272] CS703 thread_name=Thread-79 order=2 allocation_latency=17903 ns
+[   84.977617] CS703 thread_name=Thread-79 order=3 allocation_latency=78044 ns
+[   85.002410] CS703 thread_name=Thread-79 order=3 allocation_latency=72795 ns
+[   85.016470] CS703 thread_name=Thread-79 order=2 allocation_latency=1831 ns
+[   85.022588] CS703 thread_name=Thread-79 order=3 allocation_latency=2971 ns
+[   85.034510] CS703 thread_name=Thread-79 order=3 allocation_latency=12533 ns
+[   85.037097] CS703 thread_name=Thread-79 order=2 allocation_latency=1709 ns
+[   85.046931] CS703 thread_name=Thread-79 order=3 allocation_latency=2115 ns
+[   85.056374] CS703 thread_name=Thread-79 order=3 allocation_latency=9603 ns
+[   85.060093] CS703 thread_name=Thread-79 order=2 allocation_latency=5412 ns
+[   85.060490] CS703 thread_name=UnityMain order=2 allocation_latency=4394 ns
+[   85.075858] CS703 thread_name=UnityMain order=2 allocation_latency=977 ns
+[   85.085978] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3906 ns
+[   85.086313] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=13835 ns
+[   85.091274] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=7446 ns
+[   85.091386] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1017 ns
+[   85.098809] CS703 thread_name=grep order=2 allocation_latency=3092 ns
+[   85.099808] CS703 thread_name=UnityMain order=2 allocation_latency=1954 ns
+[   85.106369] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=37068 ns
+[   85.106458] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2889 ns
+[   85.177103] CS703 thread_name=UnityMain order=2 allocation_latency=1912 ns
+[   85.226786] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=8422 ns
+[   85.259698] CS703 thread_name=tgpa_Init order=3 allocation_latency=13672 ns
+[   85.327664] CS703 thread_name=GThreadBase order=1 allocation_latency=3621 ns
+[   85.379119] CS703 thread_name=GThreadBase order=3 allocation_latency=8219 ns
+[   85.696694] CS703 thread_name=GThreadBase order=3 allocation_latency=43904 ns
+[   85.726071] CS703 thread_name=d_thread order=3 allocation_latency=9156 ns
+[   85.963852] CS703 thread_name=UnityMain order=3 allocation_latency=67098 ns
+[   86.056064] CS703 thread_name=binder:834_3 order=1 allocation_latency=11393 ns
+[   86.062029] CS703 thread_name=UnityMain order=3 allocation_latency=4557 ns
+[   86.063589] CS703 thread_name=logd.klogd order=1 allocation_latency=33040 ns
+[   86.064271] CS703 thread_name=ConnectivityThr order=2 allocation_latency=11637 ns
+[   86.064324] CS703 thread_name=ConnectivityThr order=2 allocation_latency=407 ns
+[   86.067394] CS703 thread_name=UnityMain order=3 allocation_latency=3256 ns
+[   86.069861] CS703 thread_name=logd.reader.per order=2 allocation_latency=13753 ns
+[   86.069878] CS703 thread_name=DefaultDispatch order=3 allocation_latency=2034 ns
+[   86.070556] CS703 thread_name=DefaultDispatch order=3 allocation_latency=2197 ns
+[   86.071888] CS703 thread_name=DefaultDispatch order=2 allocation_latency=5941 ns
+[   86.072250] CS703 thread_name=DefaultDispatch order=3 allocation_latency=8951 ns
+[   86.072251] CS703 thread_name=DefaultDispatch order=2 allocation_latency=1750 ns
+[   86.072812] CS703 thread_name=DefaultDispatch order=3 allocation_latency=7242 ns
+[   86.073139] CS703 thread_name=DefaultDispatch order=1 allocation_latency=3703 ns
+[   86.073517] CS703 thread_name=DefaultDispatch order=2 allocation_latency=3215 ns
+[   86.073574] CS703 thread_name=DefaultDispatch order=2 allocation_latency=11759 ns
+[   86.073962] CS703 thread_name=DefaultDispatch order=2 allocation_latency=651 ns
+[   86.074017] CS703 thread_name=DefaultDispatch order=2 allocation_latency=1913 ns
+[   86.074031] CS703 thread_name=DefaultDispatch order=1 allocation_latency=488 ns
+[   86.074272] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1994 ns
+[   86.074283] CS703 thread_name=DefaultDispatch order=2 allocation_latency=611 ns
+[   86.074348] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1180 ns
+[   86.074348] CS703 thread_name=DefaultDispatch order=1 allocation_latency=1057 ns
+[   86.074462] CS703 thread_name=kworker/5:0 order=2 allocation_latency=7324 ns
+[   86.074862] CS703 thread_name=DefaultDispatch order=1 allocation_latency=448 ns
+[   86.074888] CS703 thread_name=DefaultDispatch order=3 allocation_latency=976 ns
+[   86.076045] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1099 ns
+[   86.076212] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1384 ns
+[   86.077027] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=7690 ns
+[   86.078162] CS703 thread_name=logd.klogd order=2 allocation_latency=19694 ns
+[   86.078163] CS703 thread_name=DefaultDispatch order=3 allocation_latency=976 ns
+[   86.078471] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1587 ns
+[   86.078900] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=7487 ns
+[   86.079263] CS703 thread_name=DefaultExecutor order=3 allocation_latency=7243 ns
+[   86.079452] CS703 thread_name=logd.klogd order=2 allocation_latency=12085 ns
+[   86.079469] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1017 ns
+[   86.079762] CS703 thread_name=logd.klogd order=1 allocation_latency=8830 ns
+[   86.080457] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1099 ns
+[   86.084014] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1912 ns
+[   86.085693] CS703 thread_name=DefaultDispatch order=3 allocation_latency=1383 ns
+[   86.089407] CS703 thread_name=logd.klogd order=2 allocation_latency=23519 ns
+[   86.089536] CS703 thread_name=ApmOutput order=2 allocation_latency=6184 ns
+[   86.097001] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=10702 ns
+[   86.102016] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2970 ns
+[   86.115810] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3296 ns
+[   86.121910] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=10946 ns
+[   86.123044] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2604 ns
+[   86.135727] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3825 ns
+[   86.146682] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2685 ns
+[   86.156728] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4150 ns
+[   86.163835] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3011 ns
+[   86.168520] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2482 ns
+[   86.179564] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3214 ns
+[   86.189994] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2889 ns
+[   86.197761] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2482 ns
+[   86.202268] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=9888 ns
+[   86.206847] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3133 ns
+[   86.210265] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3052 ns
+[   86.219455] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=10010 ns
+[   86.219476] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2645 ns
+[   86.227653] CS703 thread_name=binder:807_3 order=2 allocation_latency=2360 ns
+[   86.234468] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=12899 ns
+[   86.238923] CS703 thread_name=CodecLooper order=8 allocation_latency=29094 ns
+[   86.239070] CS703 thread_name=CodecLooper order=8 allocation_latency=30273 ns
+[   86.239195] CS703 thread_name=CodecLooper order=8 allocation_latency=26611 ns
+[   86.243808] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=25391 ns
+[   86.245485] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=15299 ns
+[   86.247072] CS703 thread_name=binder:807_3 order=3 allocation_latency=40446 ns
+[   86.247210] CS703 thread_name=binder:807_3 order=8 allocation_latency=65715 ns
+[   86.247837] CS703 thread_name=NDK MediaCodec_ order=8 allocation_latency=33163 ns
+[   86.250350] CS703 thread_name=logd.klogd order=2 allocation_latency=35685 ns
+[   86.250362] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=15463 ns
+[   86.254465] CS703 thread_name=binder:444_1 order=8 allocation_latency=29500 ns
+[   86.261466] CS703 thread_name=binder:444_1 order=8 allocation_latency=37150 ns
+[   86.262797] CS703 thread_name=binder:444_1 order=8 allocation_latency=48665 ns
+[   86.263603] CS703 thread_name=binder:444_1 order=8 allocation_latency=31291 ns
+[   86.264599] CS703 thread_name=binder:444_1 order=8 allocation_latency=31046 ns
+[   86.265247] CS703 thread_name=binder:444_1 order=8 allocation_latency=29867 ns
+[   86.265934] CS703 thread_name=binder:444_1 order=8 allocation_latency=32348 ns
+[   86.265961] CS703 thread_name=binder:444_1 order=2 allocation_latency=12655 ns
+[   86.266554] CS703 thread_name=binder:444_1 order=8 allocation_latency=31942 ns
+[   86.267121] CS703 thread_name=binder:444_1 order=8 allocation_latency=33854 ns
+[   86.267816] CS703 thread_name=binder:444_1 order=8 allocation_latency=32756 ns
+[   86.268098] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4394 ns
+[   86.268427] CS703 thread_name=binder:444_1 order=8 allocation_latency=32268 ns
+[   86.268439] CS703 thread_name=binder:444_1 order=4 allocation_latency=4395 ns
+[   86.268444] CS703 thread_name=binder:444_1 order=4 allocation_latency=1831 ns
+[   86.268450] CS703 thread_name=binder:444_1 order=4 allocation_latency=3499 ns
+[   86.268455] CS703 thread_name=binder:444_1 order=4 allocation_latency=2075 ns
+[   86.268461] CS703 thread_name=binder:444_1 order=4 allocation_latency=3744 ns
+[   86.268480] CS703 thread_name=binder:444_1 order=1 allocation_latency=9277 ns
+[   86.270716] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=8382 ns
+[   86.272464] CS703 thread_name=binder:807_3 order=1 allocation_latency=17212 ns
+[   86.274818] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4232 ns
+[   86.279340] CS703 thread_name=binder:444_1 order=8 allocation_latency=49805 ns
+[   86.279359] CS703 thread_name=binder:444_1 order=4 allocation_latency=5127 ns
+[   86.279367] CS703 thread_name=binder:444_1 order=4 allocation_latency=4557 ns
+[   86.279373] CS703 thread_name=binder:444_1 order=4 allocation_latency=4028 ns
+[   86.279381] CS703 thread_name=binder:444_1 order=4 allocation_latency=5493 ns
+[   86.279387] CS703 thread_name=binder:444_1 order=4 allocation_latency=3417 ns
+[   86.279445] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=11597 ns
+[   86.279781] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=13021 ns
+[   86.280517] CS703 thread_name=binder:444_1 order=8 allocation_latency=61076 ns
+[   86.280530] CS703 thread_name=binder:444_1 order=4 allocation_latency=5005 ns
+[   86.280537] CS703 thread_name=binder:444_1 order=4 allocation_latency=3743 ns
+[   86.280544] CS703 thread_name=binder:444_1 order=4 allocation_latency=3785 ns
+[   86.280550] CS703 thread_name=binder:444_1 order=4 allocation_latency=2767 ns
+[   86.280556] CS703 thread_name=binder:444_1 order=4 allocation_latency=3418 ns
+[   86.281679] CS703 thread_name=binder:444_1 order=8 allocation_latency=104533 ns
+[   86.281692] CS703 thread_name=binder:444_1 order=4 allocation_latency=4802 ns
+[   86.281701] CS703 thread_name=binder:444_1 order=4 allocation_latency=5412 ns
+[   86.281709] CS703 thread_name=binder:444_1 order=4 allocation_latency=4842 ns
+[   86.281717] CS703 thread_name=binder:444_1 order=4 allocation_latency=4964 ns
+[   86.281723] CS703 thread_name=binder:444_1 order=4 allocation_latency=4273 ns
+[   86.282905] CS703 thread_name=binder:444_1 order=8 allocation_latency=42155 ns
+[   86.282918] CS703 thread_name=binder:444_1 order=4 allocation_latency=3581 ns
+[   86.282924] CS703 thread_name=binder:444_1 order=4 allocation_latency=3947 ns
+[   86.282930] CS703 thread_name=binder:444_1 order=4 allocation_latency=2442 ns
+[   86.282934] CS703 thread_name=binder:444_1 order=4 allocation_latency=2035 ns
+[   86.282940] CS703 thread_name=binder:444_1 order=4 allocation_latency=3622 ns
+[   86.283995] CS703 thread_name=binder:444_1 order=8 allocation_latency=65715 ns
+[   86.284022] CS703 thread_name=binder:444_1 order=4 allocation_latency=4679 ns
+[   86.284037] CS703 thread_name=binder:444_1 order=4 allocation_latency=3865 ns
+[   86.284050] CS703 thread_name=binder:444_1 order=4 allocation_latency=3499 ns
+[   86.284064] CS703 thread_name=binder:444_1 order=4 allocation_latency=5859 ns
+[   86.284076] CS703 thread_name=binder:444_1 order=4 allocation_latency=3296 ns
+[   86.290234] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2564 ns
+[   86.296742] CS703 thread_name=binder:444_1 order=8 allocation_latency=31453 ns
+[   86.296759] CS703 thread_name=binder:444_1 order=4 allocation_latency=2645 ns
+[   86.296764] CS703 thread_name=binder:444_1 order=4 allocation_latency=2767 ns
+[   86.296770] CS703 thread_name=binder:444_1 order=4 allocation_latency=2238 ns
+[   86.296775] CS703 thread_name=binder:444_1 order=4 allocation_latency=2686 ns
+[   86.296779] CS703 thread_name=binder:444_1 order=4 allocation_latency=1994 ns
+[   86.296877] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1628 ns
+[   86.297843] CS703 thread_name=binder:444_1 order=8 allocation_latency=354411 ns
+[   86.297855] CS703 thread_name=binder:444_1 order=4 allocation_latency=3703 ns
+[   86.297859] CS703 thread_name=binder:444_1 order=4 allocation_latency=1668 ns
+[   86.297863] CS703 thread_name=binder:444_1 order=4 allocation_latency=1953 ns
+[   86.297867] CS703 thread_name=binder:444_1 order=4 allocation_latency=1627 ns
+[   86.297872] CS703 thread_name=binder:444_1 order=4 allocation_latency=2767 ns
+[   86.298193] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3418 ns
+[   86.298482] CS703 thread_name=binder:444_1 order=8 allocation_latency=28890 ns
+[   86.298508] CS703 thread_name=binder:444_1 order=4 allocation_latency=17293 ns
+[   86.298513] CS703 thread_name=binder:444_1 order=4 allocation_latency=1994 ns
+[   86.298517] CS703 thread_name=binder:444_1 order=4 allocation_latency=1994 ns
+[   86.298522] CS703 thread_name=binder:444_1 order=4 allocation_latency=2116 ns
+[   86.298527] CS703 thread_name=binder:444_1 order=4 allocation_latency=2767 ns
+[   86.298710] CS703 thread_name=logd.reader.per order=2 allocation_latency=227824 ns
+[   86.299469] CS703 thread_name=binder:444_1 order=8 allocation_latency=32796 ns
+[   86.299478] CS703 thread_name=binder:444_1 order=4 allocation_latency=2238 ns
+[   86.299483] CS703 thread_name=binder:444_1 order=4 allocation_latency=2116 ns
+[   86.299488] CS703 thread_name=binder:444_1 order=4 allocation_latency=1709 ns
+[   86.299493] CS703 thread_name=binder:444_1 order=4 allocation_latency=3093 ns
+[   86.299497] CS703 thread_name=binder:444_1 order=4 allocation_latency=1831 ns
+[   86.302402] CS703 thread_name=logd.reader.per order=2 allocation_latency=25553 ns
+[   86.307105] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3662 ns
+[   86.310555] CS703 thread_name=binder:444_1 order=8 allocation_latency=77678 ns
+[   86.310582] CS703 thread_name=binder:444_1 order=4 allocation_latency=6429 ns
+[   86.310598] CS703 thread_name=binder:444_1 order=4 allocation_latency=4680 ns
+[   86.310613] CS703 thread_name=binder:444_1 order=4 allocation_latency=4557 ns
+[   86.310630] CS703 thread_name=binder:444_1 order=4 allocation_latency=5941 ns
+[   86.310645] CS703 thread_name=binder:444_1 order=4 allocation_latency=4232 ns
+[   86.311303] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1872 ns
+[   86.312012] CS703 thread_name=binder:444_1 order=8 allocation_latency=70271 ns
+[   86.312044] CS703 thread_name=binder:444_1 order=4 allocation_latency=6266 ns
+[   86.312059] CS703 thread_name=binder:444_1 order=4 allocation_latency=4842 ns
+[   86.312075] CS703 thread_name=binder:444_1 order=4 allocation_latency=5615 ns
+[   86.312091] CS703 thread_name=binder:444_1 order=4 allocation_latency=4761 ns
+[   86.312107] CS703 thread_name=binder:444_1 order=4 allocation_latency=5046 ns
+[   86.313339] CS703 thread_name=binder:444_1 order=8 allocation_latency=97778 ns
+[   86.313371] CS703 thread_name=binder:444_1 order=4 allocation_latency=6144 ns
+[   86.313389] CS703 thread_name=binder:444_1 order=4 allocation_latency=6591 ns
+[   86.313406] CS703 thread_name=binder:444_1 order=4 allocation_latency=4842 ns
+[   86.313422] CS703 thread_name=binder:444_1 order=4 allocation_latency=5249 ns
+[   86.313438] CS703 thread_name=binder:444_1 order=4 allocation_latency=5127 ns
+[   86.314843] CS703 thread_name=binder:444_1 order=8 allocation_latency=161417 ns
+[   86.314887] CS703 thread_name=binder:444_1 order=4 allocation_latency=25025 ns
+[   86.314912] CS703 thread_name=binder:444_1 order=4 allocation_latency=4517 ns
+[   86.314925] CS703 thread_name=binder:444_1 order=4 allocation_latency=4435 ns
+[   86.314937] CS703 thread_name=binder:444_1 order=4 allocation_latency=4272 ns
+[   86.314950] CS703 thread_name=binder:444_1 order=4 allocation_latency=5086 ns
+[   86.316070] CS703 thread_name=UnityGfxDeviceW order=3 allocation_latency=18474 ns
+[   86.347874] CS703 thread_name=UnityGfxDeviceW order=1 allocation_latency=3907 ns
+[   86.451653] CS703 thread_name=UnityMain order=1 allocation_latency=4151 ns
+[   86.451871] CS703 thread_name=UnityMain order=1 allocation_latency=23112 ns
+[   86.485505] CS703 thread_name=UnityMain order=1 allocation_latency=3458 ns
+[   86.519177] CS703 thread_name=UnityMain order=2 allocation_latency=19124 ns
+[   86.520849] CS703 thread_name=UnityMain order=3 allocation_latency=4801 ns
+[   86.524930] CS703 thread_name=UnityMain order=3 allocation_latency=6511 ns
+[   86.525062] CS703 thread_name=UnityMain order=2 allocation_latency=4639 ns
+[   86.559303] CS703 thread_name=UnityMain order=2 allocation_latency=35726 ns
+[   86.615443] CS703 thread_name=UnityMain order=2 allocation_latency=3093 ns
+[   86.646642] CS703 thread_name=UnityMain order=1 allocation_latency=19490 ns
+[   86.695628] CS703 thread_name=binder:4935_2 order=1 allocation_latency=40934 ns
+[   86.746476] CS703 thread_name=UnityMain order=1 allocation_latency=21362 ns
+[   86.747865] CS703 thread_name=UnityMain order=3 allocation_latency=9196 ns
+[   86.748373] CS703 thread_name=UnityMain order=1 allocation_latency=4517 ns
+[   86.749594] CS703 thread_name=UnityMain order=3 allocation_latency=4679 ns
+[   86.750134] CS703 thread_name=UnityMain order=1 allocation_latency=3947 ns
+[   86.768115] CS703 thread_name=NodeLooperThrea order=1 allocation_latency=32145 ns
+[   86.776900] CS703 thread_name=NodeLooperThrea order=1 allocation_latency=26205 ns
+[   86.797977] CS703 thread_name=UnityMain order=1 allocation_latency=26448 ns
+[   86.798122] CS703 thread_name=UnityMain order=3 allocation_latency=6022 ns
+[   86.850591] CS703 thread_name=swapper/7 order=2 allocation_latency=15910 ns
+[   86.850762] CS703 thread_name=swapper/7 order=2 allocation_latency=2198 ns
+[   86.850872] CS703 thread_name=swapper/7 order=2 allocation_latency=1750 ns
+[   86.850985] CS703 thread_name=swapper/7 order=2 allocation_latency=2278 ns
+[   86.851936] CS703 thread_name=ksoftirqd/5 order=1 allocation_latency=11068 ns
+[   86.852514] CS703 thread_name=kworker/5:0 order=2 allocation_latency=12818 ns
+[   86.931292] CS703 thread_name=binder:807_4 order=2 allocation_latency=6307 ns
+[   87.134874] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=29378 ns
+[   87.135106] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3377 ns
+[   87.144940] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3133 ns
+[   87.145070] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1791 ns
+[   87.175263] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=26855 ns
+[   87.175370] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1668 ns
+[   87.240720] CS703 thread_name=UnityMain order=1 allocation_latency=30110 ns
+[   87.245041] CS703 thread_name=UnityMain order=1 allocation_latency=24658 ns
+[   87.246370] CS703 thread_name=UnityMain order=3 allocation_latency=6511 ns
+[   87.246851] CS703 thread_name=wpa_supplicant order=3 allocation_latency=8707 ns
+[   87.248011] CS703 thread_name=UnityMain order=1 allocation_latency=2848 ns
+[   87.248327] CS703 thread_name=UnityMain order=1 allocation_latency=15991 ns
+[   87.249501] CS703 thread_name=UnityMain order=1 allocation_latency=2523 ns
+[   87.260750] CS703 thread_name=UnityMain order=1 allocation_latency=3581 ns
+[   87.283783] CS703 thread_name=Dns_100_10134 order=1 allocation_latency=3540 ns
+[   87.285334] CS703 thread_name=UnityMain order=1 allocation_latency=17415 ns
+[   87.296503] CS703 thread_name=Thread-177 order=2 allocation_latency=3337 ns
+[   87.299554] CS703 thread_name=Dns_100_10134 order=3 allocation_latency=18514 ns
+[   87.305976] CS703 thread_name=binder:447_4 order=1 allocation_latency=18799 ns
+[   87.308990] CS703 thread_name=Thread-177 order=1 allocation_latency=2604 ns
+[   87.316997] CS703 thread_name=UnityGfxDeviceW order=1 allocation_latency=3377 ns
+[   87.318450] CS703 thread_name=UnityMain order=1 allocation_latency=5330 ns
+[   87.318676] CS703 thread_name=beacon-thread-2 order=3 allocation_latency=22867 ns
+[   87.318686] CS703 thread_name=UnityMain order=3 allocation_latency=4842 ns
+[   87.319727] CS703 thread_name=UnityMain order=1 allocation_latency=2970 ns
+[   87.324553] CS703 thread_name=binder:447_4 order=1 allocation_latency=6470 ns
+[   87.338572] CS703 thread_name=NodeLooperThrea order=1 allocation_latency=30110 ns
+[   87.339558] CS703 thread_name=Thread-178 order=3 allocation_latency=27140 ns
+[   87.340187] CS703 thread_name=Thread-177 order=3 allocation_latency=6063 ns
+[   87.348082] CS703 thread_name=Timer-3 order=3 allocation_latency=3174 ns
+[   87.364570] CS703 thread_name=UnityMain order=2 allocation_latency=15300 ns
+[   87.393103] CS703 thread_name=UnityMain order=1 allocation_latency=12655 ns
+[   87.393342] CS703 thread_name=UnityMain order=3 allocation_latency=4069 ns
+[   87.393952] CS703 thread_name=UnityMain order=1 allocation_latency=12491 ns
+[   87.394086] CS703 thread_name=UnityMain order=3 allocation_latency=2400 ns
+[   87.396929] CS703 thread_name=UnityMain order=2 allocation_latency=15544 ns
+[   87.421024] CS703 thread_name=UnityMain order=2 allocation_latency=3133 ns
+[   87.503780] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=15950 ns
+[   87.506175] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=15544 ns
+[   87.506569] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1994 ns
+[   87.507770] CS703 thread_name=UnityMain order=1 allocation_latency=30924 ns
+[   87.509528] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=5127 ns
+[   87.509757] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=66284 ns
+[   87.510617] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=11719 ns
+[   87.511308] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=5941 ns
+[   87.511772] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=11068 ns
+[   87.513517] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1384 ns
+[   87.514325] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4761 ns
+[   87.514999] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2360 ns
+[   87.517293] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=13102 ns
+[   87.517563] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=17822 ns
+[   87.517811] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=6917 ns
+[   87.519164] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2767 ns
+[   87.519222] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=773 ns
+[   87.519358] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1058 ns
+[   87.520878] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2442 ns
+[   87.521087] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1302 ns
+[   87.522042] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1547 ns
+[   87.522744] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3703 ns
+[   87.523262] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1546 ns
+[   87.524616] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1384 ns
+[   87.524838] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2645 ns
+[   87.525720] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1954 ns
+[   87.526625] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1302 ns
+[   87.526710] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2401 ns
+[   87.527278] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1139 ns
+[   87.527497] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1546 ns
+[   87.527516] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2604 ns
+[   87.529091] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3255 ns
+[   87.529110] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1262 ns
+[   87.529827] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1790 ns
+[   87.535862] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4638 ns
+[   87.541977] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2645 ns
+[   87.545230] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3215 ns
+[   87.547391] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4883 ns
+[   87.547538] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1220 ns
+[   87.549098] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=5656 ns
+[   87.549911] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2441 ns
+[   87.563629] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4232 ns
+[   87.569118] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=14363 ns
+[   87.573439] CS703 thread_name=UnityMain order=3 allocation_latency=2848 ns
+[   87.578543] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3418 ns
+[   87.583876] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2808 ns
+[   87.598200] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4843 ns
+[   87.598272] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2727 ns
+[   87.616969] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3947 ns
+[   87.618129] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2075 ns
+[   87.620480] CS703 thread_name=kworker/7:2 order=2 allocation_latency=2564 ns
+[   87.620615] CS703 thread_name=kworker/7:2 order=3 allocation_latency=4069 ns
+[   87.621952] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1669 ns
+[   87.622006] CS703 thread_name=swapper/7 order=2 allocation_latency=3662 ns
+[   87.622136] CS703 thread_name=swapper/7 order=2 allocation_latency=3296 ns
+[   87.630475] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3622 ns
+[   87.642850] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2035 ns
+[   87.645109] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2767 ns
+[   87.657295] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2441 ns
+[   87.659853] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3133 ns
+[   87.659901] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2483 ns
+[   87.663988] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2401 ns
+[   87.692022] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2442 ns
+[   87.692299] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3092 ns
+[   87.692926] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3133 ns
+[   87.693736] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2319 ns
+[   87.695467] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=19653 ns
+[   87.695709] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3133 ns
+[   87.695988] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2726 ns
+[   87.696016] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2157 ns
+[   87.698671] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2889 ns
+[   87.698992] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3174 ns
+[   87.699349] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4394 ns
+[   87.701318] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3215 ns
+[   87.701423] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4558 ns
+[   87.701966] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3418 ns
+[   87.703213] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4720 ns
+[   87.704163] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2808 ns
+[   87.704667] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3906 ns
+[   87.707432] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4842 ns
+[   87.707616] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4883 ns
+[   87.707639] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1505 ns
+[   87.708472] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=4028 ns
+[   87.710686] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3255 ns
+[   87.711415] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3499 ns
+[   87.711641] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4272 ns
+[   87.712978] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3377 ns
+[   87.713278] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3052 ns
+[   87.714180] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3418 ns
+[   87.715123] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=5534 ns
+[   87.715799] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1831 ns
+[   87.716598] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3174 ns
+[   87.717546] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4069 ns
+[   87.718144] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=3540 ns
+[   87.718387] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3459 ns
+[   87.719099] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2319 ns
+[   87.720315] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2889 ns
+[   87.721119] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4029 ns
+[   87.721192] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2116 ns
+[   87.721830] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=4069 ns
+[   87.722580] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=2523 ns
+[   87.729630] CS703 thread_name=android.hardwar order=1 allocation_latency=4435 ns
+[   87.743674] CS703 thread_name=UnityMain order=2 allocation_latency=22990 ns
+[   87.746376] CS703 thread_name=UnityMain order=2 allocation_latency=17659 ns
+[   87.790485] CS703 thread_name=Job.worker 1 order=2 allocation_latency=55094 ns
+[   87.903330] CS703 thread_name=Job.worker 1 order=3 allocation_latency=31942 ns
+[   87.925473] CS703 thread_name=Job.worker 1 order=3 allocation_latency=5290 ns
+[   87.929772] CS703 thread_name=Job.worker 1 order=2 allocation_latency=27140 ns
+[   87.956943] CS703 thread_name=Job.worker 1 order=3 allocation_latency=4680 ns
+[   87.956979] CS703 thread_name=Job.worker 1 order=2 allocation_latency=2115 ns
+[   87.963347] CS703 thread_name=UnityMain order=3 allocation_latency=3743 ns
+[   87.965339] CS703 thread_name=Job.worker 1 order=3 allocation_latency=2727 ns
+[   87.968680] CS703 thread_name=Job.worker 1 order=2 allocation_latency=1791 ns
+[   87.971037] CS703 thread_name=UnityMain order=3 allocation_latency=2360 ns
+[   87.972416] CS703 thread_name=UnityMain order=3 allocation_latency=4638 ns
+[   87.974147] CS703 thread_name=UnityMain order=1 allocation_latency=3296 ns
+[   87.974510] CS703 thread_name=UnityMain order=3 allocation_latency=32185 ns
+[   87.974731] CS703 thread_name=Job.worker 1 order=3 allocation_latency=3947 ns
+[   87.976487] CS703 thread_name=UnityMain order=1 allocation_latency=1546 ns
+[   87.978448] CS703 thread_name=UnityMain order=3 allocation_latency=4883 ns
+[   87.989008] CS703 thread_name=Job.worker 1 order=2 allocation_latency=1505 ns
+[   87.999682] CS703 thread_name=Job.worker 1 order=2 allocation_latency=10172 ns
+[   88.002699] CS703 thread_name=Job.worker 1 order=3 allocation_latency=11434 ns
+[   88.004513] CS703 thread_name=Job.worker 1 order=2 allocation_latency=2279 ns
+[   88.014851] CS703 thread_name=Job.worker 1 order=2 allocation_latency=2319 ns
+[   88.023572] CS703 thread_name=Job.worker 1 order=2 allocation_latency=2157 ns
+[   88.031386] CS703 thread_name=Job.worker 1 order=3 allocation_latency=4069 ns
+[   88.062981] CS703 thread_name=UnityMain order=3 allocation_latency=5818 ns
+[   88.130159] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=49276 ns
+[   88.130521] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2604 ns
+[   88.148364] CS703 thread_name=logcat order=2 allocation_latency=3662 ns
+[   88.160010] CS703 thread_name=1 order=2 allocation_latency=1790 ns
+[   88.160333] CS703 thread_name=logd.reader.per order=2 allocation_latency=34261 ns
+[   88.160555] CS703 thread_name=logd.reader.per order=2 allocation_latency=30884 ns
+[   88.162112] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=9765 ns
+[   88.162131] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=936 ns
+[   88.162559] CS703 thread_name=logd.klogd order=2 allocation_latency=37069 ns
+[   88.162577] CS703 thread_name=logd.reader.per order=2 allocation_latency=4109 ns
+[   88.162675] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1058 ns
+[   88.162768] CS703 thread_name=logd.reader.per order=1 allocation_latency=18066 ns
+[   88.162817] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=1506 ns
+[   88.162841] CS703 thread_name=logd.reader.per order=2 allocation_latency=2645 ns
+[   88.163258] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4639 ns
+[   88.163355] CS703 thread_name=logd.reader.per order=1 allocation_latency=2482 ns
+[   88.163372] CS703 thread_name=logd.reader.per order=2 allocation_latency=1424 ns
+[   88.163568] CS703 thread_name=logd.reader.per order=1 allocation_latency=1546 ns
+[   88.163776] CS703 thread_name=logd.reader.per order=1 allocation_latency=1384 ns
+[   88.164503] CS703 thread_name=shell svc 5375 order=3 allocation_latency=14242 ns
+[   88.164530] CS703 thread_name=shell svc 5375 order=1 allocation_latency=569 ns
+[   88.164715] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1099 ns
+[   88.164730] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=814 ns
+[   88.164742] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=773 ns
+[   88.166504] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=1709 ns
+[   88.166614] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=22298 ns
+[   88.166788] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2523 ns
+[   88.166813] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1587 ns
+[   88.166836] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1749 ns
+[   88.166982] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2400 ns
+[   88.168645] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3174 ns
+[   88.168797] CS703 thread_name=1 order=2 allocation_latency=1628 ns
+[   88.168822] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.168849] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1628 ns
+[   88.169840] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3825 ns
+[   88.170094] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2278 ns
+[   88.170558] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=24943 ns
+[   88.170693] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2034 ns
+[   88.171095] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3215 ns
+[   88.171810] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2971 ns
+[   88.175331] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3743 ns
+[   88.176033] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4069 ns
+[   88.176448] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=125203 ns
+[   88.176584] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=13387 ns
+[   88.177309] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3865 ns
+[   88.177942] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3378 ns
+[   88.178624] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3459 ns
+[   88.179232] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3907 ns
+[   88.179532] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=117147 ns
+[   88.180032] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2848 ns
+[   88.180356] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=119873 ns
+[   88.180835] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.181463] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3337 ns
+[   88.182294] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2727 ns
+[   88.182630] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=138387 ns
+[   88.183556] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2849 ns
+[   88.184612] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3988 ns
+[   88.184830] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=5168 ns
+[   88.184944] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3662 ns
+[   88.185596] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3906 ns
+[   88.188019] CS703 thread_name=1 order=2 allocation_latency=4191 ns
+[   88.188335] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3947 ns
+[   88.188674] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=6429 ns
+[   88.189399] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4028 ns
+[   88.190151] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2442 ns
+[   88.191929] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=8667 ns
+[   88.193823] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3052 ns
+[   88.194395] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3947 ns
+[   88.195019] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4720 ns
+[   88.195202] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2889 ns
+[   88.195994] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3255 ns
+[   88.196182] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4069 ns
+[   88.197052] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2645 ns
+[   88.197421] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4721 ns
+[   88.198377] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4069 ns
+[   88.198560] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3459 ns
+[   88.199306] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2930 ns
+[   88.199604] CS703 thread_name=1 order=2 allocation_latency=11922 ns
+[   88.199965] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3296 ns
+[   88.200684] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3336 ns
+[   88.200845] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2442 ns
+[   88.201574] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3988 ns
+[   88.201863] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2930 ns
+[   88.202632] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5086 ns
+[   88.204337] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4557 ns
+[   88.204383] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2605 ns
+[   88.205217] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3296 ns
+[   88.205799] CS703 thread_name=1 order=2 allocation_latency=1099 ns
+[   88.206186] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2849 ns
+[   88.206987] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4110 ns
+[   88.207140] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2848 ns
+[   88.207790] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.208408] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3296 ns
+[   88.209005] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2522 ns
+[   88.209596] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2483 ns
+[   88.209808] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2564 ns
+[   88.210583] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3784 ns
+[   88.211121] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=1302 ns
+[   88.211316] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3743 ns
+[   88.211849] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3743 ns
+[   88.212663] CS703 thread_name=1 order=2 allocation_latency=1139 ns
+[   88.213629] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4720 ns
+[   88.213881] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3622 ns
+[   88.214526] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3825 ns
+[   88.216514] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3662 ns
+[   88.217325] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3418 ns
+[   88.217547] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=72347 ns
+[   88.218236] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4028 ns
+[   88.218867] CS703 thread_name=1 order=2 allocation_latency=896 ns
+[   88.219218] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3458 ns
+[   88.220050] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3296 ns
+[   88.220948] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3011 ns
+[   88.221892] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3703 ns
+[   88.222479] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3215 ns
+[   88.223195] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3051 ns
+[   88.223423] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2604 ns
+[   88.224272] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3378 ns
+[   88.224523] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3500 ns
+[   88.225245] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3499 ns
+[   88.225562] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2930 ns
+[   88.226264] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3947 ns
+[   88.226412] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5005 ns
+[   88.226466] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=1505 ns
+[   88.226560] CS703 thread_name=1 order=2 allocation_latency=1017 ns
+[   88.227134] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3743 ns
+[   88.227278] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2726 ns
+[   88.228255] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3418 ns
+[   88.229247] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3865 ns
+[   88.229940] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3621 ns
+[   88.230070] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.230532] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2360 ns
+[   88.231148] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2401 ns
+[   88.232577] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2970 ns
+[   88.233948] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3377 ns
+[   88.234267] CS703 thread_name=UsbFfs-worker order=1 allocation_latency=3133 ns
+[   88.234704] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1831 ns
+[   88.235532] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2400 ns
+[   88.235565] CS703 thread_name=1 order=2 allocation_latency=814 ns
+[   88.237848] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2401 ns
+[   88.238660] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4028 ns
+[   88.238689] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1790 ns
+[   88.239818] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3581 ns
+[   88.239977] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2929 ns
+[   88.240691] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2848 ns
+[   88.241178] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.241705] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3133 ns
+[   88.242226] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3540 ns
+[   88.242889] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2523 ns
+[   88.243429] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.244230] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2360 ns
+[   88.244657] CS703 thread_name=1 order=2 allocation_latency=1668 ns
+[   88.245246] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2238 ns
+[   88.245945] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2563 ns
+[   88.246473] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2035 ns
+[   88.247126] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1912 ns
+[   88.247838] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1668 ns
+[   88.248596] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1709 ns
+[   88.249229] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1709 ns
+[   88.249757] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2360 ns
+[   88.250255] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2116 ns
+[   88.250762] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1831 ns
+[   88.251312] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2116 ns
+[   88.251980] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2767 ns
+[   88.252326] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3011 ns
+[   88.252800] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2116 ns
+[   88.252928] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1790 ns
+[   88.253270] CS703 thread_name=1 order=2 allocation_latency=855 ns
+[   88.253398] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1871 ns
+[   88.254054] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2238 ns
+[   88.254782] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4028 ns
+[   88.255933] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3215 ns
+[   88.256496] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2035 ns
+[   88.256983] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1912 ns
+[   88.257112] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2482 ns
+[   88.257579] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1872 ns
+[   88.257768] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1832 ns
+[   88.257794] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1709 ns
+[   88.258834] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3052 ns
+[   88.259021] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1750 ns
+[   88.259047] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1383 ns
+[   88.259070] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1831 ns
+[   88.259098] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1709 ns
+[   88.260731] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1994 ns
+[   88.260881] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1750 ns
+[   88.261565] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1913 ns
+[   88.261735] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1709 ns
+[   88.262010] CS703 thread_name=1 order=2 allocation_latency=1261 ns
+[   88.262235] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2563 ns
+[   88.262917] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2034 ns
+[   88.263433] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2075 ns
+[   88.264215] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1872 ns
+[   88.264785] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2035 ns
+[   88.265256] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.265999] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3499 ns
+[   88.266170] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3174 ns
+[   88.266844] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3418 ns
+[   88.267578] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2238 ns
+[   88.268328] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2238 ns
+[   88.270879] CS703 thread_name=1 order=2 allocation_latency=1017 ns
+[   88.271727] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3418 ns
+[   88.271883] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2035 ns
+[   88.272169] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2198 ns
+[   88.272574] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.273145] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2726 ns
+[   88.273827] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3784 ns
+[   88.274683] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2848 ns
+[   88.275220] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2197 ns
+[   88.276674] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3174 ns
+[   88.277552] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4109 ns
+[   88.277704] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3133 ns
+[   88.279740] CS703 thread_name=1 order=2 allocation_latency=977 ns
+[   88.285976] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3052 ns
+[   88.288896] CS703 thread_name=1 order=2 allocation_latency=895 ns
+[   88.289013] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=1668 ns
+[   88.290651] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2971 ns
+[   88.295344] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5616 ns
+[   88.295488] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3011 ns
+[   88.301420] CS703 thread_name=1 order=2 allocation_latency=1668 ns
+[   88.301481] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4231 ns
+[   88.301605] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2482 ns
+[   88.301771] CS703 thread_name=UsbFfs-worker order=1 allocation_latency=2238 ns
+[   88.302777] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3215 ns
+[   88.305088] CS703 thread_name=dmesg order=2 allocation_latency=3296 ns
+[   88.306044] CS703 thread_name=1 order=2 allocation_latency=2848 ns
+[   88.308486] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=21281 ns
+[   88.308904] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2767 ns
+[   88.309806] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=8829 ns
+[   88.309863] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2116 ns
+[   88.309889] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=5046 ns
+[   88.310488] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=977 ns
+[   88.310670] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=3214 ns
+[   88.310961] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=6348 ns
+[   88.310971] CS703 thread_name=IL2CPP Threadpo order=2 allocation_latency=2156 ns
+[   88.311126] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=936 ns
+[   88.311317] CS703 thread_name=dmesg order=3 allocation_latency=18473 ns
+[   88.311455] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2686 ns
+[   88.311678] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1220 ns
+[   88.312047] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2198 ns
+[   88.312223] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2197 ns
+[   88.312307] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=19205 ns
+[   88.312831] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=854 ns
+[   88.312971] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2482 ns
+[   88.313126] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2034 ns
+[   88.313440] CS703 thread_name=IL2CPP Threadpo order=1 allocation_latency=1424 ns
+[   88.314040] CS703 thread_name=IL2CPP Threadpo order=3 allocation_latency=2523 ns
+[   88.315836] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3784 ns
+[   88.316448] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4354 ns
+[   88.317719] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=4638 ns
+[   88.318110] CS703 thread_name=grep order=1 allocation_latency=5615 ns
+[   88.318134] CS703 thread_name=grep order=2 allocation_latency=1180 ns
+[   88.318157] CS703 thread_name=grep order=1 allocation_latency=407 ns
+[   88.318174] CS703 thread_name=grep order=2 allocation_latency=977 ns
+[   88.318734] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=5005 ns
+[   88.319269] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3092 ns
+[   88.320109] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3743 ns
+[   88.320145] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=1994 ns
+[   88.320377] CS703 thread_name=grep order=1 allocation_latency=1384 ns
+[   88.320418] CS703 thread_name=grep order=1 allocation_latency=570 ns
+[   88.320438] CS703 thread_name=grep order=2 allocation_latency=1140 ns
+[   88.320457] CS703 thread_name=grep order=1 allocation_latency=529 ns
+[   88.320487] CS703 thread_name=grep order=2 allocation_latency=1424 ns
+[   88.320507] CS703 thread_name=grep order=1 allocation_latency=407 ns
+[   88.320526] CS703 thread_name=grep order=2 allocation_latency=1058 ns
+[   88.320545] CS703 thread_name=grep order=1 allocation_latency=366 ns
+[   88.320565] CS703 thread_name=grep order=2 allocation_latency=1302 ns
+[   88.320583] CS703 thread_name=grep order=1 allocation_latency=407 ns
+[   88.320605] CS703 thread_name=grep order=2 allocation_latency=773 ns
+[   88.320625] CS703 thread_name=grep order=1 allocation_latency=407 ns
+[   88.320644] CS703 thread_name=grep order=2 allocation_latency=936 ns
+[   88.320663] CS703 thread_name=grep order=1 allocation_latency=529 ns
+[   88.320682] CS703 thread_name=grep order=2 allocation_latency=1180 ns
+[   88.320700] CS703 thread_name=grep order=1 allocation_latency=407 ns
+[   88.320722] CS703 thread_name=grep order=2 allocation_latency=854 ns
+[   88.320740] CS703 thread_name=grep order=1 allocation_latency=732 ns
+[   88.320989] CS703 thread_name=shell svc 5379 order=2 allocation_latency=6307 ns
+[   88.321191] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=3662 ns
+[   88.321324] CS703 thread_name=UsbFfs-worker order=2 allocation_latency=2970 ns

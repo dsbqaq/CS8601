@@ -1,0 +1,1 @@
+04-28 02:27:21.555  1343  1399 I ActivityTaskManager: Displayed com.UCMobile/com.uc.browser.InnerUCMobile for user 0: +693ms

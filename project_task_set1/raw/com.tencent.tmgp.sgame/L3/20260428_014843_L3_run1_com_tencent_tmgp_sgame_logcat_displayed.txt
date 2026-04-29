@@ -1,0 +1,1 @@
+04-28 01:48:37.418  1302  1398 I ActivityTaskManager: Displayed com.tencent.tmgp.sgame/.SGameActivity for user 0: +3s650ms

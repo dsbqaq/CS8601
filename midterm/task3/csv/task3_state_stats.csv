@@ -1,0 +1,3 @@
+state,num_traces,cpu_ms_avg,cpu_ms_p95,sched_pct_avg,sched_pct_p95,wall_pct_avg,wall_pct_p95
+mem_insufficient,6,0.0,0.0,0.0,0.0,0.0,0.0
+mem_sufficient,6,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,27 @@
+% Project Task Set 1.1: low-level allocation latency vs. high-level cold-launch latency.
+% Values are reported as mean of per-run means +/- maximum absolute deviation across runs.
+% Low-level latency uses app-only CS703 samples; high-level latency uses TTID (Displayed).
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.15}
+    \caption{Cold-launch latency comparison under different memory-pressure levels.}
+    \label{tab:set1_latency_relationship}
+    \begin{tabular}{lcc}
+        \hline
+        App (State) & Low-level allocation latency (\(\mu s\)) & High-level startup latency (ms) \\
+        \hline
+        Honor of Kings (L1) & 1.62 \(\pm\) 0.31 & 2185 \(\pm\) 962 \\
+        Honor of Kings (L2) & 6.23 \(\pm\) 4.76 & 2407 \(\pm\) 218 \\
+        Honor of Kings (L3) & 28.21 \(\pm\) 9.54 & 5512 \(\pm\) 2619 \\
+        Douyin (L1) & 4.95 \(\pm\) 2.18 & 1686 \(\pm\) 52 \\
+        Douyin (L2) & 5.42 \(\pm\) 4.04 & 1750 \(\pm\) 323 \\
+        Douyin (L3) & 4.76 \(\pm\) 0.88 & 3818 \(\pm\) 2512 \\
+        UC Browser (L1) & 5.20 \(\pm\) 0.71 & 683 \(\pm\) 10 \\
+        UC Browser (L2) & 7.81 \(\pm\) 1.11 & 695 \(\pm\) 133 \\
+        UC Browser (L3) & 6.88 \(\pm\) 2.22 & 902 \(\pm\) 33 \\
+        \hline
+    \end{tabular}
+\end{table}

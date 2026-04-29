@@ -1,0 +1,6 @@
+compact_stall 44
+compact_fail 42
+compact_success 2
+compact_daemon_wake 0
+compact_daemon_migrate_scanned 0
+compact_daemon_free_scanned 0

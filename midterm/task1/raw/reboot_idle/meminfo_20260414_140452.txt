@@ -1,0 +1,9 @@
+MemFree:         6356316 kB
+MemAvailable:    8327172 kB
+Active:           297824 kB
+Inactive:        3602456 kB
+Active(anon):      17164 kB
+Inactive(anon):  1240580 kB
+Active(file):     280660 kB
+Inactive(file):  2361876 kB
+SwapFree:        5672852 kB

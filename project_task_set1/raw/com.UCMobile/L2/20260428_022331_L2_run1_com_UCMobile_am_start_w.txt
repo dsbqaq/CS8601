@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.UCMobile/.main.UCMobile }
+Status: ok
+LaunchState: COLD
+Activity: com.UCMobile/com.uc.browser.InnerUCMobile
+TotalTime: 758
+WaitTime: 760
+Complete

@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.tencent.tmgp.sgame/.SGameActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.tencent.tmgp.sgame/.SGameActivity
+TotalTime: 2625
+WaitTime: 2627
+Complete

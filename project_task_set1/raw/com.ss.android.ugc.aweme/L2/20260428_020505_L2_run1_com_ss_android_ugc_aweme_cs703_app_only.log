@@ -1,0 +1,9 @@
+[   95.990924] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=11759 ns
+[   95.991749] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1302 ns
+[   95.998479] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1098 ns
+[   96.004632] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1424 ns
+[   96.013393] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1302 ns
+[   96.017893] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1383 ns
+[   96.018727] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1139 ns
+[   96.023486] CS703 thread_name=droid.ugc.aweme order=1 allocation_latency=1465 ns
+[   98.357375] CS703 thread_name=droid.ugc.aweme order=3 allocation_latency=19084 ns

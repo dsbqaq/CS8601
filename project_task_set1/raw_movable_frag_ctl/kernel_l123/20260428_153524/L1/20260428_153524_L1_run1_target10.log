@@ -1,0 +1,10 @@
+MOVFRAG config target_score=10.00 tolerance=2.00 order=9 span_mb=16 batch_spans=4 max_mb=4096 keep_stride_pages=16 min_available_kb=800000 hold_sec=30 kernel_control=/sys/kernel/debug/movfrag/control kernel_keep_pages=1 kernel_batch_blocks=8
+MOVFRAG phase=initial score=8.33 high_order_ratio=0.9167 total_free_kb=6608156 high_order_free_kb=6057984 mem_available_kb=8148000 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG target_reached score=8.33 target=10.00 tolerance=2.00
+MOVFRAG phase=hold score=8.33 high_order_ratio=0.9167 total_free_kb=6608156 high_order_free_kb=6057984 mem_available_kb=8148000 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=hold score=8.18 high_order_ratio=0.9182 total_free_kb=6597716 high_order_free_kb=6057984 mem_available_kb=8146988 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=hold score=8.11 high_order_ratio=0.9189 total_free_kb=6592804 high_order_free_kb=6057984 mem_available_kb=8146260 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=hold score=8.19 high_order_ratio=0.9181 total_free_kb=6598548 high_order_free_kb=6057984 mem_available_kb=8154376 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=hold score=8.15 high_order_ratio=0.9185 total_free_kb=6591040 high_order_free_kb=6053888 mem_available_kb=8151084 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=hold score=8.26 high_order_ratio=0.9174 total_free_kb=6599272 high_order_free_kb=6053888 mem_available_kb=8154684 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0
+MOVFRAG phase=released score=1.31 high_order_ratio=0.9869 total_free_kb=6597260 high_order_free_kb=6510592 mem_available_kb=8154696 zones=1 spans=0 mapped_mb=0.0 resident_mb=0.0

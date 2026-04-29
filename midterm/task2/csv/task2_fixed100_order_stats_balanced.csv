@@ -1,0 +1,5 @@
+order,low_raw_count,high_raw_count,balanced_count_per_group,low_avg_ns_balanced,low_p50_ns_balanced,low_p95_ns_balanced,low_max_ns_balanced,high_avg_ns_balanced,high_p50_ns_balanced,high_p95_ns_balanced,high_max_ns_balanced
+1,15538,4001,4001,4383,1464,18555,1541503,9389,5167,39754,1409627
+2,4519,830,830,11780,2523,51269,727376,26841,4110,131795,802937
+3,7349,5835,5835,12740,4191,39795,6671509,10833,5859,41870,303671
+4,201,90,90,3982,2848,7731,9847,7118,6429,11271,41870

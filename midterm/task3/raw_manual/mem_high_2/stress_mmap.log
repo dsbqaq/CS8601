@@ -1,0 +1,8 @@
+stress-ng: info:  [4040] setting to a 4 mins run per stressor
+stress-ng: info:  [4040] dispatching hogs: 1 mmap
+stress-ng: info:  [4042] mmap: using 6GB per stressor instance (total 6GB of 6.83GB available memory)
+stress-ng: info:  [4040] skipped: 0
+stress-ng: info:  [4040] passed: 1: mmap (1)
+stress-ng: info:  [4040] failed: 0
+stress-ng: info:  [4040] metrics untrustworthy: 0
+stress-ng: info:  [4040] successful run completed in 4 mins

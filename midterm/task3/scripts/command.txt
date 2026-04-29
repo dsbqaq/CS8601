@@ -1,0 +1,16 @@
+MMAP_BYTES=8G VM_BYTES=4G STRESS_TIMEOUT_SEC=300 STARTUP_CHECK_SEC=1 ./midterm/task3/scripts/run_task3_manual_window.sh com.tencent.tmgp.sgame
+MMAP_BYTES=8G VM_BYTES=4G STRESS_TIMEOUT_SEC=300 STARTUP_CHECK_SEC=1 ./midterm/task3/scripts/run_task3_manual_window.sh com.tencent.qqlive
+MMAP_BYTES=8G VM_BYTES=4G STRESS_TIMEOUT_SEC=300 STARTUP_CHECK_SEC=1 ./midterm/task3/scripts/run_task3_manual_window.sh com.autonavi.minimap
+MMAP_BYTES=8G VM_BYTES=4G STRESS_TIMEOUT_SEC=300 STARTUP_CHECK_SEC=1 ./midterm/task3/scripts/run_task3_manual_window.sh com.UCMobile
+MMAP_BYTES=8G VM_BYTES=4G STRESS_TIMEOUT_SEC=300 STARTUP_CHECK_SEC=1 ./midterm/task3/scripts/run_task3_manual_window.sh com.ss.android.ugc.aweme
+统一操作：开机，获取root，解锁屏幕，连接wifi，启动app
+特殊操作：
+相机：拍3张照片，录制两个10s的视频
+王者荣耀：扫码登录
+高德地图：搜索目的地，导航到目的地
+腾讯视频：播放视频，打开不同频道
+uc：打开多个窗口，搜索内容
+抖音：滑动播放视频，关键词搜索视频
+特殊结果：
+抖音，uc：闪退；
+王者荣耀：提示内存不足 清空之后再运行

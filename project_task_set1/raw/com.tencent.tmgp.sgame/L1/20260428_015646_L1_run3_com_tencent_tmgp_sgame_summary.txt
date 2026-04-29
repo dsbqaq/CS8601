@@ -1,0 +1,26 @@
+app_package=com.tencent.tmgp.sgame
+state=L1
+run=3
+activity=com.tencent.tmgp.sgame/.SGameActivity
+measured_at=20260428_015646
+ttid_ms=NA
+fully_drawn_ms=NA
+
+[am_start_W]
+Starting: Intent { cmp=com.tencent.tmgp.sgame/.SGameActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.tencent.tmgp.sgame/.SGameActivity
+TotalTime: 3147
+WaitTime: 3150
+Complete
+
+[logcat_displayed]
+04-28 01:56:39.144  1302  1399 I ActivityTaskManager: Displayed com.tencent.tmgp.sgame/.SGameActivity for user 0: +3s147ms
+04-28 01:56:42.416  1302  1399 I ActivityTaskManager: Fully drawn com.tencent.tmgp.sgame/.SGameActivity: +6s425ms
+
+[cs703_count]
+1532
+
+[cs703_app_count]
+270

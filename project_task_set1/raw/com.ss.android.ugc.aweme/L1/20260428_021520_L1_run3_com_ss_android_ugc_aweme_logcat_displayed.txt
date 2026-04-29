@@ -1,0 +1,1 @@
+04-28 02:15:09.426  1322  1398 I ActivityTaskManager: Displayed com.ss.android.ugc.aweme/.splash.SplashActivity for user 0: +1s640ms

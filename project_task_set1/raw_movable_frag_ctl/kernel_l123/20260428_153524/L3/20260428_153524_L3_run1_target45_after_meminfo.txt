@@ -1,0 +1,6 @@
+MemTotal:       11825460 kB
+MemFree:         6765876 kB
+MemAvailable:    8310936 kB
+Unevictable:      121000 kB
+AnonPages:       1164132 kB
+CmaFree:            8040 kB

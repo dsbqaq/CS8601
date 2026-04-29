@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.ss.android.ugc.aweme/.splash.SplashActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ss.android.ugc.aweme/.main.MainActivity
+TotalTime: 2853
+WaitTime: 2859
+Complete

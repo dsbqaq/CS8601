@@ -1,0 +1,25 @@
+app_package=com.ss.android.ugc.aweme
+state=L1
+run=1
+activity=com.ss.android.ugc.aweme/.splash.SplashActivity
+measured_at=20260428_020301
+ttid_ms=NA
+fully_drawn_ms=NA
+
+[am_start_W]
+Starting: Intent { cmp=com.ss.android.ugc.aweme/.splash.SplashActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ss.android.ugc.aweme/.main.MainActivity
+TotalTime: 1679
+WaitTime: 1682
+Complete
+
+[logcat_displayed]
+04-28 02:02:51.907  1296  1383 I ActivityTaskManager: Displayed com.ss.android.ugc.aweme/.splash.SplashActivity for user 0: +1s679ms
+
+[cs703_count]
+2247
+
+[cs703_app_count]
+10

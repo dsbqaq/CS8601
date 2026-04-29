@@ -1,0 +1,6 @@
+marker_pages=0
+marker_kb=0
+fragmented_blocks=0
+last_order=9
+last_keep_pages=1
+alloc_failures=0

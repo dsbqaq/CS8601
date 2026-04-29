@@ -1,0 +1,25 @@
+app_package=com.UCMobile
+state=L1
+run=2
+activity=com.UCMobile/.main.UCMobile
+measured_at=20260428_022734
+ttid_ms=NA
+fully_drawn_ms=NA
+
+[am_start_W]
+Starting: Intent { cmp=com.UCMobile/.main.UCMobile }
+Status: ok
+LaunchState: COLD
+Activity: com.UCMobile/com.uc.browser.InnerUCMobile
+TotalTime: 693
+WaitTime: 695
+Complete
+
+[logcat_displayed]
+04-28 02:27:21.555  1343  1399 I ActivityTaskManager: Displayed com.UCMobile/com.uc.browser.InnerUCMobile for user 0: +693ms
+
+[cs703_count]
+3666
+
+[cs703_app_count]
+198

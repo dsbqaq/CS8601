@@ -1,0 +1,2 @@
+level,initial_score,hold_mean,hold_std,hold_min,hold_max,released_score,raise_steps,csv
+L3,8.567,43.23141666666667,0.010979741446055345,43.2172,43.2504,2.035,139,/Users/Haolong Wang/Desktop/course/CS8601/project p2/project_task_set1/raw_movable_frag_ctl/kernel_l123/20260428_154658/L3/20260428_154658_L3_run1_target45.csv
